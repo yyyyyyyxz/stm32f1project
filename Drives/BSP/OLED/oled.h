@@ -19,14 +19,15 @@
 #define OLED_MODE_HARD               1
 #define OLED_SCREEN_MAX              4U
 
-/* 引脚都在这个端口上。软件 I2C 可任选两脚，硬件 I2C 只能用芯片规定的脚 */
+/* SCL、SDA 各自所在端口。软件 I2C 可任选两脚，硬件 I2C 只能用芯片规定的脚 */
 #define OLED_SCL_GPIO_Port               GPIOB
 #define OLED_SCL_GPIO_CLK_ENABLE()       __HAL_RCC_GPIOB_CLK_ENABLE()
 #define OLED_SDA_GPIO_Port               GPIOB
 #define OLED_SDA_GPIO_CLK_ENABLE()       __HAL_RCC_GPIOB_CLK_ENABLE()
 #define OLED_LOW                         GPIO_PIN_RESET
 #define OLED_HIGH                        GPIO_PIN_SET
-#define OLED_PIN(pin, a)                 HAL_GPIO_WritePin(OLED_GPIO_Port, (pin), (a))
+#define OLED_SCL_PIN(pin, a)             HAL_GPIO_WritePin(OLED_SCL_GPIO_Port, (pin), (a))
+#define OLED_SDA_PIN(pin, a)             HAL_GPIO_WritePin(OLED_SDA_GPIO_Port, (pin), (a))
 
 #define OLED_SOFT_SCL_Pin                GPIO_PIN_8
 #define OLED_SOFT_SDA_Pin                GPIO_PIN_9
@@ -77,7 +78,7 @@ void Oled_Refresh(void);
 void Oled_Display(uint8_t sw);
 void Oled_ColorTurn(uint8_t mode);
 void Oled_DisplayTurn(uint8_t dir);
-void Oled_ShowString(uint8_t x, uint8_t y, const char *str, uint8_t size);
+void Oled_ShowString(uint8_t x, uint8_t y, const char *str, uint8_t size); /* 只写显存，调用后要 Oled_Refresh */
 void Oled_ShowChinese(uint8_t x, uint8_t y, uint8_t index, uint8_t size);
 
 #endif /* __OLED_H__ */

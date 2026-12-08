@@ -14,13 +14,13 @@
 /*----------------------------------------------------------------------------*/
 /*                                   DATA                                     */
 /*----------------------------------------------------------------------------*/
-/* 引脚定义 */
-#define LED1_Pin                 GPIO_PIN_14
+/* 板载灯在 PC13。PC14、PC15 是后左电机方向脚 */
+#define LED1_Pin                 GPIO_PIN_13
 #define LED1_GPIO_Port           GPIOC
 #define LED1_GPIO_CLK_ENABLE()   __HAL_RCC_GPIOC_CLK_ENABLE()
 
-#define LED2_Pin                 GPIO_PIN_15
-#define LED2_GPIO_Port           GPIOC             
+#define LED2_Pin                 GPIO_PIN_13
+#define LED2_GPIO_Port           GPIOC
 #define LED2_GPIO_CLK_ENABLE()   __HAL_RCC_GPIOC_CLK_ENABLE()
 /* 带参宏，控制 LED 灯亮灭的宏，可以像内联函数一样使用
  * 若 LED 低电平亮，设置 ON=0，OFF=1;若 LED 高电平亮，设置 ON=1 ，OFF=0

@@ -7,7 +7,7 @@
  * Author      : yyyyyyyxz@gmail.com
  * Update date : 2026.11.21
  *-----------------------------------------------------------------------------
- * Note        : Oled_Init(mode, scl, sda) 登记一块屏。引脚在 OLED_GPIO_Port。
+ * Note        : Oled_Init(mode, scl, sda) 登记一块屏。SCL 在 OLED_SCL_GPIO_Port，SDA 在 OLED_SDA_GPIO_Port。
  *               软件 I2C 可任选两脚。硬件 I2C 只认 PB6/PB7、PB8/PB9、PB10/PB11。
  *               多块屏共用显存，刷新时逐块送出。
  *
@@ -90,16 +90,16 @@ static void oled_delay(void)
  * 功能: 发送软件 I2C 起始信号
  * 参数: link 目标屏，使用其中的 SCL/SDA
  * 返回: None
- * 说明: 电平由 OLED_PIN 宏写出
+ * 说明: SCL、SDA 分别由 OLED_SCL_PIN、OLED_SDA_PIN 写出
  */
 static void oled_start(const OledLink *link)
 {
-    OLED_PIN(link->sda_pin, OLED_HIGH);
-    OLED_PIN(link->scl_pin, OLED_HIGH);
+    OLED_SDA_PIN(link->sda_pin, OLED_HIGH);
+    OLED_SCL_PIN(link->scl_pin, OLED_HIGH);
     oled_delay();
-    OLED_PIN(link->sda_pin, OLED_LOW);
+    OLED_SDA_PIN(link->sda_pin, OLED_LOW);
     oled_delay();
-    OLED_PIN(link->scl_pin, OLED_LOW);
+    OLED_SCL_PIN(link->scl_pin, OLED_LOW);
     oled_delay();
 }
 
@@ -111,10 +111,10 @@ static void oled_start(const OledLink *link)
  */
 static void oled_stop(const OledLink *link)
 {
-    OLED_PIN(link->sda_pin, OLED_LOW);
-    OLED_PIN(link->scl_pin, OLED_HIGH);
+    OLED_SDA_PIN(link->sda_pin, OLED_LOW);
+    OLED_SCL_PIN(link->scl_pin, OLED_HIGH);
     oled_delay();
-    OLED_PIN(link->sda_pin, OLED_HIGH);
+    OLED_SDA_PIN(link->sda_pin, OLED_HIGH);
 }
 
 /**
@@ -125,11 +125,11 @@ static void oled_stop(const OledLink *link)
  */
 static void oled_wait_ack(const OledLink *link)
 {
-    OLED_PIN(link->sda_pin, OLED_HIGH);
+    OLED_SDA_PIN(link->sda_pin, OLED_HIGH);
     oled_delay();
-    OLED_PIN(link->scl_pin, OLED_HIGH);
+    OLED_SCL_PIN(link->scl_pin, OLED_HIGH);
     oled_delay();
-    OLED_PIN(link->scl_pin, OLED_LOW);
+    OLED_SCL_PIN(link->scl_pin, OLED_LOW);
     oled_delay();
 }
 
@@ -147,16 +147,16 @@ static void oled_write_byte(const OledLink *link, uint8_t data)
     {
         if ((data & 0x80U) != 0U)
         {
-            OLED_PIN(link->sda_pin, OLED_HIGH);
+            OLED_SDA_PIN(link->sda_pin, OLED_HIGH);
         }
         else
         {
-            OLED_PIN(link->sda_pin, OLED_LOW);
+            OLED_SDA_PIN(link->sda_pin, OLED_LOW);
         }
         oled_delay();
-        OLED_PIN(link->scl_pin, OLED_HIGH);
+        OLED_SCL_PIN(link->scl_pin, OLED_HIGH);
         oled_delay();
-        OLED_PIN(link->scl_pin, OLED_LOW);
+        OLED_SCL_PIN(link->scl_pin, OLED_LOW);
         data <<= 1;
     }
 }
@@ -497,7 +497,7 @@ static void oled_show_ascii(uint8_t x, uint8_t y, char ch, uint8_t size)
  * 功能: 初始化一块 OLED
  * 参数: mode 为 OLED_MODE_SOFT 或 OLED_MODE_HARD，scl_pin、sda_pin 为 SCL 和 SDA
  * 返回: None
- * 说明: 每对引脚一块屏，最多 OLED_SCREEN_MAX 块。端口是 OLED_GPIO_Port
+ * 说明: 每对引脚一块屏，最多 OLED_SCREEN_MAX 块。SCL、SDA 分别使用各自端口
  */
 void Oled_Init(uint8_t mode, uint16_t scl_pin, uint16_t sda_pin)
 {
@@ -525,22 +525,28 @@ void Oled_Init(uint8_t mode, uint16_t scl_pin, uint16_t sda_pin)
     link->mode = mode;
     link->scl_pin = scl_pin;
     link->sda_pin = sda_pin;
-    OLED_GPIO_CLK_ENABLE();
+    OLED_SCL_GPIO_CLK_ENABLE();
+    OLED_SDA_GPIO_CLK_ENABLE();
 
-    gpio.Pin = scl_pin | sda_pin;
     gpio.Pull = GPIO_PULLUP;
     gpio.Speed = GPIO_SPEED_FREQ_HIGH;
     if (mode == OLED_MODE_SOFT)
     {
         gpio.Mode = GPIO_MODE_OUTPUT_OD;
-        HAL_GPIO_Init(OLED_GPIO_Port, &gpio);
-        OLED_PIN(scl_pin, OLED_HIGH);
-        OLED_PIN(sda_pin, OLED_HIGH);
+        gpio.Pin = scl_pin;
+        HAL_GPIO_Init(OLED_SCL_GPIO_Port, &gpio);
+        gpio.Pin = sda_pin;
+        HAL_GPIO_Init(OLED_SDA_GPIO_Port, &gpio);
+        OLED_SCL_PIN(scl_pin, OLED_HIGH);
+        OLED_SDA_PIN(sda_pin, OLED_HIGH);
     }
     else
     {
         gpio.Mode = GPIO_MODE_AF_OD;
-        HAL_GPIO_Init(OLED_GPIO_Port, &gpio);
+        gpio.Pin = scl_pin;
+        HAL_GPIO_Init(OLED_SCL_GPIO_Port, &gpio);
+        gpio.Pin = sda_pin;
+        HAL_GPIO_Init(OLED_SDA_GPIO_Port, &gpio);
 
         if (inst == I2C1)
         {
@@ -605,7 +611,6 @@ void Oled_Refresh(void)
 void Oled_Clear(void)
 {
     memset(s_gram, 0, sizeof(s_gram));
-    Oled_Refresh();
 }
 
 /**
@@ -702,7 +707,6 @@ void Oled_ShowString(uint8_t x, uint8_t y, const char *str, uint8_t size)
         str++;
         x = (uint8_t)(x + size / 2U);
     }
-    Oled_Refresh();
 }
 
 /**
@@ -760,7 +764,6 @@ void Oled_ShowChinese(uint8_t x, uint8_t y, uint8_t index, uint8_t size)
         }
         y = y0;
     }
-    Oled_Refresh();
 }
 
 /*----------------------------------------------------------------------------*/

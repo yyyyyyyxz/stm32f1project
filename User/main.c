@@ -5,9 +5,9 @@
  * File name   : main.c
  * Description : Protects_Templete
  * Author      : yyyyyyyxz@gmail.com
- * Update date : 2026.11.9
+ * Update date : 2026.12.07
  *-----------------------------------------------------------------------------
- * Note        :
+ * Note        : 串口3遥控，串口2收坐标。菜单、超声、舵机和麦轮在 App_Task。
  *
  *
 **/
@@ -25,7 +25,7 @@
 /*----------------------------------------------------------------------------*/
 /*                                   DATA                                     */
 /*----------------------------------------------------------------------------*/
-/* None */
+static Delay_TimerMs s_led;
 
 /*----------------------------------------------------------------------------*/
 /*                                 FUNCTION                                   */
@@ -40,11 +40,20 @@ int main(void)
 {
 		System_Init();    /* 系统初始化 */
 		Device_Init();		/* 设备初始化 */
+		Delay_TimerMsStart(&s_led, 500U);
 
     while(1)
     {
-        LED1_TURN();
-        Delay_ms(1000);
+        App_Task();
+        if (Car_IsMoving() != 0U)
+        {
+            LED1(ON);
+        }
+        else if (Delay_TimerMsExpired(&s_led) != 0U)
+        {
+            Delay_TimerMsStart(&s_led, 500U);
+            LED1_TURN();
+        }
     }
 }
 

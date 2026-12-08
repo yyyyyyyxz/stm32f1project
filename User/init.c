@@ -56,11 +56,19 @@ void Device_Init(void)
 		if (DEVICE_KEY)
 			Key_Init();                            /* KEY   Init */
 		if (DEVICE_USART)
-			Usart_Init(115200);			   						 /* USART Init */
+			Usart_Init(9600);			   						   /* USART3 蓝牙遥控 */
+		if (DEVICE_VISION)
+			Usart2_Init(115200);                   /* USART2 视觉坐标 */
+		if (DEVICE_MOTOR)
+			Motor_Init();                          /* 四轮电机 */
 		if (DEVICE_OLED)
-		{
 			Oled_Init(OLED_MODE_SOFT, OLED_SOFT_SCL_Pin, OLED_SOFT_SDA_Pin);
-			Oled_Init(OLED_MODE_HARD, OLED_HARD_SCL_Pin, OLED_HARD_SDA_Pin);
+		if (DEVICE_HCSR04)
+			Hcsr04_Init();
+		if (DEVICE_SERVO)
+		{
+			Sg90_Init();
+			Sg90_SetAngle(90U);
 		}
 }
 

@@ -15,26 +15,32 @@
 /*----------------------------------------------------------------------------*/
 /*                                   DATA                                     */
 /*----------------------------------------------------------------------------*/
-/* 以下为串口1定义
- * 默认是选择USART1的
- * 注意: 通过修改这几个宏定义,可以支持USART1~UART5中的任意一个串口
- */
-#define USART_TX_GPIO_PORT                  GPIOA
-#define USART_TX_GPIO_PIN                   GPIO_PIN_9
-#define USART_TX_GPIO_CLK_ENABLE()          do{ __HAL_RCC_GPIOA_CLK_ENABLE(); }while(0)   /* PA口时钟使能 */
+/* 遥控走 USART3。原车 TIM1 的 PA9/PA10 是后左和前左的 PWM，不能再当串口1 */
+#define USART_TX_GPIO_PORT                  GPIOB
+#define USART_TX_GPIO_PIN                   GPIO_PIN_10
+#define USART_TX_GPIO_CLK_ENABLE()          do{ __HAL_RCC_GPIOB_CLK_ENABLE(); }while(0)
 
-#define USART_RX_GPIO_PORT                  GPIOA
-#define USART_RX_GPIO_PIN                   GPIO_PIN_10
-#define USART_RX_GPIO_CLK_ENABLE()          do{ __HAL_RCC_GPIOA_CLK_ENABLE(); }while(0)   /* PA口时钟使能 */
+#define USART_RX_GPIO_PORT                  GPIOB
+#define USART_RX_GPIO_PIN                   GPIO_PIN_11
+#define USART_RX_GPIO_CLK_ENABLE()          do{ __HAL_RCC_GPIOB_CLK_ENABLE(); }while(0)
 
-#define USART_UX                            USART1
-#define USART_UX_IRQn                       USART1_IRQn
-#define USART_UX_IRQHandler                 USART1_IRQHandler
-#define USART_UX_CLK_ENABLE()               do{ __HAL_RCC_USART1_CLK_ENABLE(); }while(0)  /* USART1 时钟使能 */
+#define USART_UX                            USART3
+#define USART_UX_IRQn                       USART3_IRQn
+#define USART_UX_IRQHandler                 USART3_IRQHandler
+#define USART_UX_CLK_ENABLE()               do{ __HAL_RCC_USART3_CLK_ENABLE(); }while(0)
+
+/* 视觉坐标走 USART2，和原工程一样 */
+#define USART2_TX_GPIO_PORT                 GPIOA
+#define USART2_TX_GPIO_PIN                  GPIO_PIN_2
+#define USART2_RX_GPIO_PORT                 GPIOA
+#define USART2_RX_GPIO_PIN                  GPIO_PIN_3
+
+#define VISION_LINE_LEN                     32U
 
 #define USART_REC_LEN               200         /* 定义最大接收字节数 200 */
 #define USART_EN_RX                 1           /* 使能（1）/禁止（0）串口1接收 */
-#define RXBUFFERSIZE                10          /* 缓存大小 */
+#define RXBUFFERSIZE                1           /* 中断里一次收 1 字节，按键才能立刻生效 */
+#define USART_RING_SIZE             64          /* 主循环来不及读时暂存在这里 */
 
 extern UART_HandleTypeDef UART_InitStruct;       /* HAL UART句柄 */
 
@@ -45,7 +51,11 @@ extern uint8_t g_rx_buffer[RXBUFFERSIZE];       /* HAL库UART接收buffer */
 /*----------------------------------------------------------------------------*/
 /*                           FUNCTION DECLARATION                             */
 /*----------------------------------------------------------------------------*/
-void Usart_Init(uint32_t bound);                /* 串口初始化函数 */
+void Usart_Init(uint32_t bound);                /* USART3，遥控 */
+void Usart2_Init(uint32_t bound);               /* USART2，视觉坐标 */
+void Usart_Send(const uint8_t *data, uint16_t len); /* 从 USART3 发送 */
+uint8_t Usart_Read(uint8_t *data);              /* 读 USART3，1 表示取到 */
+uint8_t Usart2_Read(uint8_t *data);             /* 读 USART2，1 表示取到 */
 
 
 #endif /* __USART_H__ */
