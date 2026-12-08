@@ -48,6 +48,8 @@ static void app_auto(void);
 static void app_key(uint8_t data);
 static void app_put3(char *dst, int16_t value);
 static void app_show(void);
+static void app_append(char *dst, uint16_t *n, int16_t value);
+static void app_report(void);
 
 /*----------------------------------------------------------------------------*/
 /*                                   DATA                                     */
@@ -159,6 +161,27 @@ static void app_auto(void)
  */
 static void app_key(uint8_t data)
 {
+    if (data == 0x01U)
+    {
+        s_mode = APP_DRIVE;
+        s_dirty = 1U;
+        return;
+    }
+    if (data == 0x02U)
+    {
+        s_mode = APP_AUTO;
+        s_camera = 1U;
+        s_servo = 1U;
+        s_dirty = 1U;
+        return;
+    }
+    if (data == 0x04U)
+    {
+        s_ultra = (uint8_t)(s_ultra == 0U);
+        s_dirty = 1U;
+        return;
+    }
+
     if (s_mode == APP_HOME)
     {
         if (app_is(data, 'a') != 0U)
@@ -391,6 +414,74 @@ static void app_show(void)
 }
 
 /**
+ * 功能: 把有符号数追加进上报文本
+ * 参数: dst 缓冲，n 当前长度，value 数值
+ * 返回: None
+ * 说明: 只用于主控板发给体验端的短帧
+ */
+static void app_append(char *dst, uint16_t *n, int16_t value)
+{
+    char tmp[6];
+    uint8_t i = 0U;
+    uint16_t mag;
+
+    if (value < 0)
+    {
+        dst[(*n)++] = '-';
+        mag = (uint16_t)(-(int32_t)value);
+    }
+    else
+    {
+        mag = (uint16_t)value;
+    }
+
+    do
+    {
+        tmp[i++] = (char)('0' + (mag % 10U));
+        mag = (uint16_t)(mag / 10U);
+    } while ((mag != 0U) && (i < (uint8_t)sizeof(tmp)));
+
+    while (i > 0U)
+    {
+        dst[(*n)++] = tmp[--i];
+    }
+}
+
+/**
+ * 功能: 把云台超声波和角度发给体验端
+ * 参数: None
+ * 返回: None
+ * 说明: 帧为 *距离,角度,太近,模式,避障,云台跟随。距离无效时为 -1
+ */
+static void app_report(void)
+{
+    char buf[40];
+    uint16_t n = 0U;
+    uint8_t near = 0U;
+
+    if ((s_dist >= 0) && (s_dist < HCSR04_NEAR_CM))
+    {
+        near = 1U;
+    }
+
+    buf[n++] = '*';
+    app_append(buf, &n, s_dist);
+    buf[n++] = ',';
+    app_append(buf, &n, (int16_t)Sg90_GetAngle());
+    buf[n++] = ',';
+    app_append(buf, &n, (int16_t)near);
+    buf[n++] = ',';
+    app_append(buf, &n, (int16_t)s_mode);
+    buf[n++] = ',';
+    app_append(buf, &n, (int16_t)s_ultra);
+    buf[n++] = ',';
+    app_append(buf, &n, (int16_t)s_servo);
+    buf[n++] = '\r';
+    buf[n++] = '\n';
+    Usart_Send((const uint8_t *)buf, n);
+}
+
+/**
  * 功能: 菜单、测距、视觉和底盘的一轮处理
  * 参数: None
  * 返回: None
@@ -406,15 +497,12 @@ void App_Task(void)
         app_key(data);
     }
 
-    if ((s_ultra != 0U) && (Delay_TimerMsExpired(&s_range) != 0U))
+    if (Delay_TimerMsExpired(&s_range) != 0U)
     {
-        Delay_TimerMsStart(&s_range, 100U);
+        Delay_TimerMsStart(&s_range, 200U);
         s_dist = Hcsr04_Distance();
+        app_report();
         s_dirty = 1U;
-    }
-    else if (s_ultra == 0U)
-    {
-        s_dist = -1;
     }
 
     if (s_mode == APP_AUTO)

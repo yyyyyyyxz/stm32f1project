@@ -1,0 +1,61 @@
+{
+  "name": "mecanum-ground-station",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "main": "electron/main.cjs",
+  "author": "智能网球小车",
+  "description": "智能网球小车桌面应用",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "electron:dev": "electron electron/main.cjs --dev",
+    "dist:win": "vite build && electron-builder --win"
+  },
+  "dependencies": {
+    "@element-plus/icons-vue": "^2.3.2",
+    "element-plus": "^2.13.7",
+    "pinia": "^3.0.4",
+    "vue": "^3.5.32",
+    "vue-router": "^4.6.4"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^6.0.5",
+    "electron": "^35.7.5",
+    "electron-builder": "^26.0.12",
+    "sass": "^1.99.0",
+    "typescript": "~5.9.3",
+    "vite": "^8.0.4",
+    "vue-tsc": "^3.2.6"
+  },
+  "build": {
+    "appId": "com.tenniscar.app",
+    "productName": "智能网球小车",
+    "directories": {
+      "output": "dist-app"
+    },
+    "files": [
+      "dist/**/*",
+      "electron/**/*",
+      "build/icon.png"
+    ],
+    "asar": true,
+    "npmRebuild": false,
+    "win": {
+      "icon": "build/icon.png",
+      "target": [
+        "portable",
+        "nsis"
+      ]
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "shortcutName": "智能网球小车"
+    },
+    "portable": {
+      "artifactName": "智能网球小车.exe"
+    }
+  }
+}

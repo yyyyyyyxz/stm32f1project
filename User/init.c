@@ -56,7 +56,7 @@ void Device_Init(void)
 		if (DEVICE_KEY)
 			Key_Init();                            /* KEY   Init */
 		if (DEVICE_USART)
-			Usart_Init(9600);			   						   /* USART3 蓝牙遥控 */
+			Usart_Init(115200);			   					   /* USART3 主控，体验端 115200 */
 		if (DEVICE_VISION)
 			Usart2_Init(115200);                   /* USART2 视觉坐标 */
 		if (DEVICE_MOTOR)

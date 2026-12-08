@@ -1,0 +1,68 @@
+@use 'variables' as *;
+
+:root {
+  --color-primary: #{$color-primary};
+  --color-bg: #{$color-bg};
+  --color-sidebar: #{$color-sidebar};
+  --color-sidebar-active: #{$color-sidebar-active};
+  --color-sidebar-active-text: #{$color-sidebar-active-text};
+  --color-header-bg: #{$color-header-bg};
+  --color-header-border: #{$color-header-border};
+  --color-dock-bg: #{$color-dock-bg};
+  --color-dock-border: #{$color-dock-border};
+  --color-widget-bg: #{$color-widget-bg};
+  --color-widget-shadow: #{$color-widget-shadow};
+  --color-widget-titlebar: #{$color-widget-titlebar};
+  --text-primary: #173024;
+  --text-secondary: #3e624c;
+  --text-muted: #6d8a78;
+  --border-color: rgba(20, 108, 67, 0.14);
+  --hover-bg: rgba(20, 108, 67, 0.06);
+  --glow-color: rgba(20, 108, 67, 0.12);
+  --bg-primary: #ffffff;
+  --bg-secondary: #f4f7f1;
+  --bg-tertiary: rgba(214, 239, 74, 0.35);
+  --ball: #d6ef4a;
+  --court: #1f7a45;
+  --log-terminal-bg: #f7faf4;
+}
+
+[data-theme='dark'] {
+  --color-primary: #d6ef4a;
+  --color-bg: #10241c;
+  --color-sidebar: #163028;
+  --color-sidebar-active: rgba(214, 239, 74, 0.14);
+  --color-sidebar-active-text: #d6ef4a;
+  --color-header-bg: rgba(16, 36, 28, 0.94);
+  --color-header-border: rgba(214, 239, 74, 0.16);
+  --color-dock-bg: rgba(22, 48, 40, 0.8);
+  --color-dock-border: rgba(214, 239, 74, 0.16);
+  --color-widget-bg: #173228;
+  --color-widget-shadow: rgba(0, 0, 0, 0.28);
+  --color-widget-titlebar: #143026;
+  --text-primary: #f3f7ef;
+  --text-secondary: #c5d7c4;
+  --text-muted: #8eaa96;
+  --border-color: rgba(214, 239, 74, 0.16);
+  --hover-bg: rgba(214, 239, 74, 0.08);
+  --glow-color: rgba(214, 239, 74, 0.12);
+  --bg-primary: #173228;
+  --bg-secondary: #123026;
+  --bg-tertiary: rgba(214, 239, 74, 0.12);
+  --ball: #d6ef4a;
+  --court: #1b6b40;
+  --log-terminal-bg: #0e221b;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+html, body, #app {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'Microsoft YaHei', sans-serif;
+  background: var(--color-bg);
+  color: var(--text-primary);
+}
+
+button, input, select, textarea { font: inherit; color: inherit; }

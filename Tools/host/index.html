@@ -1,0 +1,985 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#101614">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="description" content="STM32 麦轮车地面站">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icon-192.png">
+<title>麦轮地面站</title>
+<style>
+  :root {
+    --bg: #101614;
+    --panel: #17211e;
+    --ink: #e7f2ec;
+    --muted: #93a79c;
+    --line: #2c4038;
+    --amber: #e2a43a;
+    --cyan: #7fd3c4;
+    --ok: #3ddc97;
+    --bad: #ff6b6b;
+    --zero: #8ea197;
+  }
+  * { box-sizing: border-box; }
+  html, body { height: 100%; }
+  body {
+    margin: 0;
+    color: var(--ink);
+    background: #101614;
+    font: 15px/1.45 "Segoe UI", "Microsoft YaHei", sans-serif;
+    display: flex;
+    flex-direction: column;
+  }
+  button, select, input, textarea { font: inherit; color: inherit; }
+  button {
+    border: 1px solid var(--line);
+    background: #121a18;
+    border-radius: 10px;
+    padding: 8px 12px;
+    cursor: pointer;
+  }
+  button:hover { border-color: #4d6b60; }
+  button:disabled { opacity: 0.45; cursor: not-allowed; }
+  button.on, button.active { background: #2a2112; border-color: var(--amber); color: var(--amber); }
+  button.auto.active { background: #102824; border-color: var(--cyan); color: var(--cyan); }
+  header {
+    display: flex;
+    justify-content: space-between;
+    gap: 16px;
+    align-items: center;
+    flex-wrap: wrap;
+    padding: 12px 18px;
+    border-bottom: 1px solid var(--line);
+    background: #0c1210;
+  }
+  .brand { display: flex; align-items: baseline; gap: 12px; }
+  h1 { margin: 0; font-size: 22px; font-weight: 650; }
+  #mode-label {
+    color: var(--amber);
+    font-family: Consolas, "Cascadia Mono", monospace;
+    font-size: 18px;
+  }
+  .links, .row, .modes, .switches, .presets { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+  .dot { width: 8px; height: 8px; border-radius: 50%; background: #5c6b64; display: inline-block; }
+  .dot.on { background: var(--ok); }
+  .status { color: var(--muted); font-size: 13px; }
+  .status.ok { color: var(--ok); }
+  .status.bad { color: var(--bad); }
+  .banner {
+    margin: 10px 18px 0;
+    padding: 8px 10px;
+    border-radius: 8px;
+    background: #3a201c;
+    color: #ffc7c2;
+  }
+  main {
+    flex: 1;
+    min-height: 0;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 12px;
+    padding: 12px;
+  }
+  section {
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    padding: 14px;
+    min-width: 0;
+  }
+  h2 { margin: 0 0 10px; font-size: 16px; font-weight: 650; }
+  .hint { color: var(--muted); font-size: 13px; margin: 8px 0 0; }
+  canvas { width: 100%; height: 280px; display: block; background: #0c1210; border-radius: 12px; }
+  .readout { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 10px; }
+  .readout article, .note {
+    background: #101816;
+    border-radius: 10px;
+    padding: 8px 10px;
+  }
+  .readout span, .k { color: var(--muted); font-size: 12px; }
+  .readout b, .mono { font-family: Consolas, "Cascadia Mono", monospace; font-weight: 600; }
+  .wheels { grid-column: 1 / -1; display: grid; grid-template-columns: 1fr 1fr; gap: 4px 12px; }
+  .pos { color: var(--ok); }
+  .neg { color: var(--bad); }
+  .zero { color: var(--zero); }
+  .pilot { display: flex; flex-direction: column; gap: 12px; }
+  .stick-wrap { display: flex; gap: 14px; align-items: center; }
+  .stick {
+    position: relative;
+    width: 230px;
+    height: 230px;
+    border-radius: 50%;
+    border: 1px solid var(--line);
+    background:
+      linear-gradient(var(--line), var(--line)) center/1px 100% no-repeat,
+      linear-gradient(var(--line), var(--line)) center/100% 1px no-repeat,
+      radial-gradient(circle, #1d2b27 0 58%, #101816 59%);
+    touch-action: none;
+    user-select: none;
+  }
+  .knob {
+    position: absolute;
+    left: calc(50% - 28px);
+    top: calc(50% - 28px);
+    width: 56px;
+    height: 56px;
+    border-radius: 50%;
+    background: var(--amber);
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.35);
+  }
+  .spin { display: flex; flex-direction: column; gap: 8px; }
+  .spin button, #stop-now { min-width: 92px; min-height: 48px; }
+  #stop-now { background: #2a1616; border-color: #6e3030; }
+  .target-line { margin-top: 8px; font-size: 18px; }
+  details { margin: 0 12px 12px; background: #121a18; border: 1px solid var(--line); border-radius: 12px; padding: 8px 12px; }
+  summary { cursor: pointer; color: var(--muted); }
+  label { color: var(--muted); font-size: 13px; }
+  select, input[type="number"], textarea {
+    background: #0c1210;
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    padding: 6px 8px;
+  }
+  input[type="number"] { width: 84px; }
+  textarea { width: 100%; min-height: 52px; resize: vertical; }
+  .logs { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 8px; }
+  .log {
+    height: 140px;
+    overflow: auto;
+    background: #0c1210;
+    border-radius: 8px;
+    padding: 8px;
+    color: #d5e6dc;
+    font: 12px/1.45 Consolas, "Cascadia Mono", monospace;
+    white-space: pre-wrap;
+  }
+  .log .rx { color: #9ee0c8; }
+  .log .tx { color: #f0c38a; }
+  .log .muted { color: #8d9d94; }
+  @media (max-width: 980px) {
+    header, .stick-wrap { align-items: flex-start; flex-direction: column; }
+    main, .logs { grid-template-columns: 1fr; }
+    .stick { width: min(230px, 100%); height: 230px; }
+  }
+</style>
+</head>
+<body>
+<header>
+  <div class="brand">
+    <h1>麦轮地面站</h1>
+    <div id="mode-label">首页</div>
+  </div>
+  <div class="links">
+    <button type="button" id="remote-connect"><span id="remote-dot" class="dot"></span> <span class="link-label">连接车体</span></button>
+    <span id="remote-status" class="status">未连接</span>
+    <button type="button" id="vision-connect"><span id="vision-dot" class="dot"></span> <span class="link-label">连接视觉</span></button>
+    <span id="vision-status" class="status">未连接</span>
+    <button type="button" id="fullscreen">全屏</button>
+  </div>
+</header>
+<p id="secure" class="banner" hidden></p>
+<main>
+  <section>
+    <h2>车辆</h2>
+    <canvas id="car" width="640" height="560"></canvas>
+    <div class="readout">
+      <article><span>指令</span><b id="cmd-twist">停车</b></article>
+      <article><span>车端回报</span><b id="rep-twist">尚未回报</b></article>
+      <div class="wheels mono" id="wheels"></div>
+    </div>
+    <p class="hint">回报格式为车体速度和左前、右前、左后、右后。方向不变时车端不重复应答，超过 800 ms 没有新指令会自己停车。</p>
+  </section>
+  <section class="pilot">
+    <h2>操纵</h2>
+    <div class="modes" id="modes">
+      <button type="button" data-mode="home" class="active">首页</button>
+      <button type="button" data-mode="manual">手动</button>
+      <button type="button" data-mode="drive">驾驶</button>
+      <button type="button" data-mode="auto" class="auto">自动</button>
+    </div>
+    <div class="switches" id="switches">
+      <button type="button" data-toggle="ultra">超声限速 关</button>
+      <button type="button" data-toggle="camera">摄像 关</button>
+      <button type="button" data-toggle="servo">舵机 回中</button>
+      <button type="button" data-toggle="bt">蓝牙 开</button>
+    </div>
+    <div class="stick-wrap">
+      <div id="stick" class="stick" role="application" aria-label="平移摇杆，上为前进">
+        <div id="knob" class="knob"></div>
+      </div>
+      <div class="spin">
+        <button type="button" id="spin-q">逆时针</button>
+        <button type="button" id="stop-now">停车</button>
+        <button type="button" id="spin-e">顺时针</button>
+      </div>
+    </div>
+    <p class="hint" id="stick-read">摇杆回中。键盘 WASD 平移，Q E 旋转，X 停车。推动摇杆会先进入驾驶页。</p>
+  </section>
+  <section>
+    <h2>视觉目标</h2>
+    <canvas id="field" width="640" height="560"></canvas>
+    <div class="target-line mono" id="target-line">尚未设置目标</div>
+    <div class="presets">
+      <button type="button" data-target="40,80">偏左</button>
+      <button type="button" data-target="80,80">直行</button>
+      <button type="button" data-target="120,80">偏右</button>
+      <button type="button" data-target="-1,-1">目标丢失</button>
+      <label><input type="checkbox" id="vision-lock"> 每 200 ms 锁定重发</label>
+    </div>
+    <p class="hint">画面横坐标 0 到 160。小于 70 左转，大于 90 右转，中间直行。纵坐标小于 0 时自动模式停车。自动页忽略摇杆。</p>
+  </section>
+</main>
+<details>
+  <summary>链路记录</summary>
+  <div class="row" style="margin-top:8px">
+    <label>车体波特率 <select id="remote-baud"><option>9600</option><option>115200</option></select></label>
+    <label>视觉波特率 <select id="vision-baud"><option>9600</option><option selected>115200</option></select></label>
+    <label>重发 <input id="repeat-ms" type="number" min="50" max="2000" value="150"> ms</label>
+    <label><input type="checkbox" id="stop-release" checked> 松开发 X</label>
+    <label><input type="checkbox" id="keyboard" checked> 键盘</label>
+    <button type="button" id="align">按上电状态对齐</button>
+  </div>
+  <p class="hint">车体 USART3：PB10 发送、PB11 接收，9600。视觉 USART2：PA2 发送、PA3 接收，115200。8N1。USB 转串口 TX 接单片机 RX，共地。模式和开关按本站发出的指令估计，上电后若已经操作过，先点对齐再重新选择。</p>
+  <div class="logs">
+    <div>
+      <div class="k">车体</div>
+      <textarea id="remote-raw" placeholder="文本或十六进制 AA 15 55"></textarea>
+      <div class="row">
+        <label><input type="checkbox" id="remote-hex"> 十六进制</label>
+        <button type="button" id="remote-raw-send">发送</button>
+        <button type="button" id="remote-clear">清空</button>
+      </div>
+      <div id="remote-log" class="log"></div>
+    </div>
+    <div>
+      <div class="k">视觉</div>
+      <textarea id="vision-raw" placeholder="例如 80,80"></textarea>
+      <div class="row">
+        <label><input type="checkbox" id="vision-hex"> 十六进制</label>
+        <label><input type="checkbox" id="vision-nl" checked> 加 LF</label>
+        <button type="button" id="vision-raw-send">发送</button>
+        <button type="button" id="vision-clear">清空</button>
+      </div>
+      <div id="vision-log" class="log"></div>
+    </div>
+  </div>
+</details>
+<script>
+(function () {
+  var gcs = {
+    mode: "home",
+    ultra: false,
+    servo: false,
+    camera: false,
+    bt: true,
+    target: null,
+    reported: null,
+    cmdBits: 0
+  };
+  var stick = { vx: 0, vy: 0 };
+  var keys = {};
+  var lastBits = -1;
+  var lastMotionAt = 0;
+  var lastVisionAt = 0;
+  var names = { home: "首页", manual: "手动", drive: "驾驶", auto: "自动" };
+
+  function $(id) { return document.getElementById(id); }
+  function hexByte(value) {
+    var text = value.toString(16).toUpperCase();
+    return text.length < 2 ? "0" + text : text;
+  }
+  function formatHex(bytes) {
+    return Array.from(bytes, hexByte).join(" ");
+  }
+  function formatAscii(bytes) {
+    return Array.from(bytes, function (b) {
+      return b >= 32 && b < 127 ? String.fromCharCode(b) : ".";
+    }).join("");
+  }
+  function stamp() {
+    var now = new Date();
+    function two(n, w) {
+      var s = String(n);
+      while (s.length < w) s = "0" + s;
+      return s;
+    }
+    return two(now.getHours(), 2) + ":" + two(now.getMinutes(), 2) + ":" + two(now.getSeconds(), 2);
+  }
+  function chars(text) {
+    var out = [];
+    var i;
+    for (i = 0; i < text.length; i++) out.push(text.charCodeAt(i));
+    return out;
+  }
+  function twistFromBits(bits) {
+    return {
+      vx: ((bits & 8) ? 1 : 0) - ((bits & 4) ? 1 : 0),
+      vy: ((bits & 1) ? 1 : 0) - ((bits & 2) ? 1 : 0),
+      wz: ((bits & 16) ? 1 : 0) - ((bits & 32) ? 1 : 0)
+    };
+  }
+  function wheelSpeed(sum) {
+    var speed = sum * 100;
+    if (speed > 100) return 100;
+    if (speed < -100) return -100;
+    return speed;
+  }
+  function wheelsFromTwist(t) {
+    return [
+      wheelSpeed(t.vy + t.vx - t.wz),
+      wheelSpeed(t.vy - t.vx + t.wz),
+      wheelSpeed(t.vy - t.vx - t.wz),
+      wheelSpeed(t.vy + t.vx + t.wz)
+    ];
+  }
+  function zone(x, y) {
+    if (x < 0 || y < 0) return "丢失";
+    if (x < 70) return "左转";
+    if (x > 90) return "右转";
+    return "直行";
+  }
+
+  var secure = $("secure");
+  var serialOk = window.isSecureContext && navigator.serial;
+  if (!window.isSecureContext) {
+    secure.hidden = false;
+    secure.textContent = "当前地址不能打开串口。在 Tools\\host 执行 python -m http.server 8765，再用 Chrome 或 Edge 打开 http://localhost:8765 。";
+  } else if (!navigator.serial) {
+    secure.hidden = false;
+    secure.textContent = "这个浏览器没有网页串口。请用 Chrome 或 Edge 打开同一地址。安装入口在浏览器菜单的“安装应用”。";
+  }
+
+  function Link(statusId, dotId, logId, buttonId, baudId) {
+    this.statusEl = $(statusId);
+    this.dotEl = $(dotId);
+    this.logEl = $(logId);
+    this.button = $(buttonId);
+    this.baudEl = $(baudId);
+    this.idle = this.button.querySelector(".link-label").textContent;
+    this.port = null;
+    this.reader = null;
+    this.writer = null;
+    this.chain = Promise.resolve();
+    this.line = "";
+    this.onLine = null;
+  }
+  Link.prototype.setStatus = function (text, kind) {
+    this.statusEl.textContent = text;
+    this.statusEl.className = "status" + (kind ? " " + kind : "");
+    var live = !!this.writer;
+    this.dotEl.className = "dot" + (live ? " on" : "");
+    var label = this.button.querySelector(".link-label");
+    if (label) label.textContent = live ? this.idle.replace("连接", "断开") : this.idle;
+    this.baudEl.disabled = live;
+  };
+  Link.prototype.log = function (kind, text) {
+    var line = document.createElement("div");
+    line.className = kind;
+    line.textContent = stamp() + " " + text;
+    this.logEl.appendChild(line);
+    while (this.logEl.childNodes.length > 200) this.logEl.removeChild(this.logEl.firstChild);
+    this.logEl.scrollTop = this.logEl.scrollHeight;
+  };
+  Link.prototype.connect = async function () {
+    if (!serialOk) {
+      this.setStatus("不能打开串口", "bad");
+      return;
+    }
+    try {
+      var port = await navigator.serial.requestPort();
+      await port.open({
+        baudRate: Number(this.baudEl.value),
+        dataBits: 8,
+        stopBits: 1,
+        parity: "none",
+        flowControl: "none"
+      });
+      this.port = port;
+      this.writer = port.writable.getWriter();
+      this.setStatus("已连接 " + this.baudEl.value, "ok");
+      this.log("muted", "已打开 " + this.baudEl.value + " 8N1");
+      this.readLoop();
+    } catch (err) {
+      this.setStatus(err && err.message ? err.message : "连接失败", "bad");
+    }
+  };
+  Link.prototype.readLoop = async function () {
+    this.reader = this.port.readable.getReader();
+    try {
+      while (true) {
+        var result = await this.reader.read();
+        if (result.done) break;
+        if (result.value) this.receive(result.value);
+      }
+    } catch (err) {
+      if (this.port) this.setStatus(err && err.message ? err.message : "接收中断", "bad");
+    } finally {
+      try { this.reader.releaseLock(); } catch (e) {}
+      this.reader = null;
+    }
+  };
+  Link.prototype.receive = function (bytes) {
+    this.log("rx", "RX " + formatHex(bytes) + "  " + formatAscii(bytes));
+    var i;
+    for (i = 0; i < bytes.length; i++) {
+      var ch = String.fromCharCode(bytes[i]);
+      if (ch === "\n") {
+        var line = this.line.replace(/\r$/, "");
+        this.line = "";
+        if (this.onLine && line) this.onLine(line);
+      } else if (this.line.length < 240) {
+        this.line += ch;
+      } else {
+        this.line = "";
+      }
+    }
+  };
+  Link.prototype.write = function (bytes, silent) {
+    var self = this;
+    if (!this.writer) {
+      if (!silent) {
+        this.log("muted", "未连接，未发送 " + formatHex(bytes));
+        this.setStatus("未连接", "bad");
+      }
+      return;
+    }
+    var copy = new Uint8Array(bytes);
+    this.chain = this.chain.then(function () {
+      return self.writer.write(copy);
+    }).then(function () {
+      if (!silent) self.log("tx", "TX " + formatHex(copy) + "  " + formatAscii(copy));
+    }).catch(function (err) {
+      self.setStatus(err && err.message ? err.message : "发送失败", "bad");
+    });
+  };
+  Link.prototype.close = async function () {
+    var port = this.port;
+    this.port = null;
+    this.line = "";
+    try { if (this.reader) await this.reader.cancel(); } catch (e) {}
+    try { if (this.writer) this.writer.releaseLock(); } catch (e) {}
+    this.writer = null;
+    try { if (port) await port.close(); } catch (e) {}
+    this.setStatus("未连接", "");
+    this.log("muted", "已断开");
+  };
+
+  var remote = new Link("remote-status", "remote-dot", "remote-log", "remote-connect", "remote-baud");
+  var vision = new Link("vision-status", "vision-dot", "vision-log", "vision-connect", "vision-baud");
+  remote.onLine = function (line) {
+    if (line.charAt(0) !== "#") return;
+    var parts = line.slice(1).split(",").map(Number);
+    if (parts.length < 7 || parts.some(function (n) { return !Number.isFinite(n); })) return;
+    gcs.reported = {
+      vx: parts[0], vy: parts[1], wz: parts[2],
+      wheels: parts.slice(3, 7),
+      at: Date.now()
+    };
+    renderReadout();
+  };
+
+  function renderChrome() {
+    $("mode-label").textContent = names[gcs.mode];
+    document.querySelectorAll("[data-mode]").forEach(function (btn) {
+      btn.classList.toggle("active", btn.getAttribute("data-mode") === gcs.mode);
+    });
+    var labels = {
+      ultra: gcs.ultra ? "超声限速 开" : "超声限速 关",
+      camera: gcs.camera ? "摄像 开" : "摄像 关",
+      servo: gcs.servo ? "舵机 跟随" : "舵机 回中",
+      bt: gcs.bt ? "蓝牙 开" : "蓝牙 关"
+    };
+    document.querySelectorAll("[data-toggle]").forEach(function (btn) {
+      var key = btn.getAttribute("data-toggle");
+      btn.textContent = labels[key];
+      btn.classList.toggle("on", !!gcs[key]);
+    });
+    $("spin-q").classList.toggle("on", !!keys.Q);
+    $("spin-e").classList.toggle("on", !!keys.E);
+  }
+  function renderReadout() {
+    var cmd = twistFromBits(gcs.cmdBits);
+    $("cmd-twist").textContent = "vx " + cmd.vx + "  vy " + cmd.vy + "  wz " + cmd.wz;
+    var rep = $("rep-twist");
+    var wheels = wheelsFromTwist(cmd);
+    var source = "指令估算";
+    if (gcs.reported) {
+      var age = Math.round((Date.now() - gcs.reported.at) / 100) / 10;
+      rep.textContent = "vx " + gcs.reported.vx + "  vy " + gcs.reported.vy + "  wz " + gcs.reported.wz + "  " + age + "s";
+      wheels = gcs.reported.wheels;
+      source = "车端回报";
+    } else {
+      rep.textContent = "尚未回报";
+    }
+    var box = $("wheels");
+    box.textContent = "";
+    ["左前", "右前", "左后", "右后"].forEach(function (name, index) {
+      var item = document.createElement("div");
+      var value = wheels[index];
+      item.className = value > 0 ? "pos" : value < 0 ? "neg" : "zero";
+      item.textContent = name + " " + value;
+      box.appendChild(item);
+    });
+    box.dataset.source = source;
+  }
+  function describeBits(bits) {
+    if (!bits) return "停车";
+    var text = [];
+    if (bits & 1) text.push("前");
+    if (bits & 2) text.push("后");
+    if (bits & 4) text.push("左");
+    if (bits & 8) text.push("右");
+    if (bits & 16) text.push("逆时针");
+    if (bits & 32) text.push("顺时针");
+    return text.join(" ");
+  }
+
+  function bitsNow() {
+    var bits = 0;
+    if (stick.vy > 0 || keys.W) bits |= 1;
+    if (stick.vy < 0 || keys.S) bits |= 2;
+    if (stick.vx < 0 || keys.A) bits |= 4;
+    if (stick.vx > 0 || keys.D) bits |= 8;
+    if (keys.Q) bits |= 16;
+    if (keys.E) bits |= 32;
+    return bits;
+  }
+  function payload(bits) {
+    var order = [["W", 1], ["S", 2], ["A", 4], ["D", 8], ["Q", 16], ["E", 32]];
+    var found = [];
+    order.forEach(function (item) {
+      if (bits & item[1]) found.push(item[0]);
+    });
+    if (found.length === 1) return { bytes: [found[0].charCodeAt(0)], label: found[0] };
+    return { bytes: [0xAA, bits, 0x55], label: "AA " + hexByte(bits) + " 55" };
+  }
+  function leadForDrive() {
+    if (gcs.mode === "drive") return "";
+    if (gcs.mode === "home") return "md";
+    if (gcs.mode === "manual") return "d";
+    return "tmd";
+  }
+  function repeatMs() {
+    var value = Number($("repeat-ms").value);
+    if (!Number.isFinite(value)) return 150;
+    return Math.min(2000, Math.max(50, value));
+  }
+  function commandMotion(force) {
+    var bits = bitsNow();
+    if (!bits) return;
+    var changed = bits !== lastBits;
+    var now = Date.now();
+    if (!force && !changed && now - lastMotionAt < repeatMs()) return;
+    gcs.cmdBits = bits;
+    renderReadout();
+    if (!remote.writer) {
+      if (changed) {
+        lastBits = bits;
+        remote.log("muted", "未连接，未发送 " + payload(bits).label);
+        $("stick-read").textContent = describeBits(bits) + "，车体未连接";
+      }
+      return;
+    }
+    lastMotionAt = now;
+    lastBits = bits;
+    var pack = payload(bits);
+    var lead = leadForDrive();
+    if (lead) gcs.mode = "drive";
+    remote.write(Uint8Array.from(chars(lead).concat(pack.bytes)), !changed && !lead);
+    $("stick-read").textContent = describeBits(bits) + (lead ? "，已进入驾驶" : "");
+    renderChrome();
+    renderReadout();
+  }
+  function releaseMotion() {
+    if (bitsNow() !== 0) return;
+    lastBits = -1;
+    gcs.cmdBits = 0;
+    $("stick-read").textContent = "摇杆回中。键盘 WASD 平移，Q E 旋转，X 停车。";
+    renderReadout();
+    if (!$("stop-release").checked || gcs.mode !== "drive" || !remote.writer) return;
+    remote.write(Uint8Array.of(0x58), false);
+  }
+  function sendMode(text, next) {
+    if (!remote.writer) {
+      remote.log("muted", "未连接，未发送 " + text);
+      remote.setStatus("未连接", "bad");
+      return;
+    }
+    remote.write(Uint8Array.from(chars(text)), false);
+    gcs.mode = next;
+    if (next !== "drive") {
+      keys = {};
+      stick.vx = 0;
+      stick.vy = 0;
+      gcs.cmdBits = 0;
+      centerKnob();
+    }
+    renderChrome();
+    renderReadout();
+  }
+  function go(target) {
+    var now = gcs.mode;
+    if (target === now) return;
+    var text = "";
+    if (target === "home") text = now === "drive" ? "tt" : "t";
+    else if (target === "manual") text = now === "home" ? "m" : now === "auto" ? "tm" : "t";
+    else if (target === "drive") text = now === "home" ? "md" : now === "manual" ? "d" : "tmd";
+    else text = now === "home" ? "a" : now === "manual" ? "ta" : "tta";
+    sendMode(text, target);
+  }
+  function toggle(name) {
+    var letter = { ultra: "c", camera: "j", bt: "l", servo: "D" }[name];
+    var lead = "";
+    if (gcs.mode === "home") lead = "m";
+    else if (gcs.mode === "auto") lead = "tm";
+    else if (gcs.mode === "drive") lead = "t";
+    if (!remote.writer) {
+      remote.log("muted", "未连接，未发送 " + lead + letter);
+      remote.setStatus("未连接", "bad");
+      return;
+    }
+    remote.write(Uint8Array.from(chars(lead + letter)), false);
+    gcs.mode = "manual";
+    gcs[name] = !gcs[name];
+    keys = {};
+    stick.vx = 0;
+    stick.vy = 0;
+    gcs.cmdBits = 0;
+    centerKnob();
+    renderChrome();
+    renderReadout();
+  }
+
+  var stickEl = $("stick");
+  var knob = $("knob");
+  function centerKnob() {
+    knob.style.transform = "translate(0px, 0px)";
+  }
+  function moveStick(event) {
+    var rect = stickEl.getBoundingClientRect();
+    var dx = event.clientX - (rect.left + rect.width / 2);
+    var dy = event.clientY - (rect.top + rect.height / 2);
+    var limit = Math.max(20, rect.width / 2 - 28);
+    var clx = Math.max(-limit, Math.min(limit, dx));
+    var cly = Math.max(-limit, Math.min(limit, dy));
+    knob.style.transform = "translate(" + clx + "px, " + cly + "px)";
+    var nx = dx / limit;
+    var ny = dy / limit;
+    stick.vx = Math.abs(nx) < 0.28 ? 0 : (nx > 0 ? 1 : -1);
+    stick.vy = Math.abs(ny) < 0.28 ? 0 : (ny > 0 ? -1 : 1);
+    if (bitsNow() === 0) releaseMotion();
+    else commandMotion(false);
+  }
+  stickEl.addEventListener("pointerdown", function (event) {
+    stickEl.setPointerCapture(event.pointerId);
+    moveStick(event);
+  });
+  stickEl.addEventListener("pointermove", function (event) {
+    if (!stickEl.hasPointerCapture(event.pointerId)) return;
+    moveStick(event);
+  });
+  function endStick() {
+    stick.vx = 0;
+    stick.vy = 0;
+    centerKnob();
+    if (bitsNow()) commandMotion(true);
+    else releaseMotion();
+  }
+  stickEl.addEventListener("pointerup", endStick);
+  stickEl.addEventListener("pointercancel", endStick);
+
+  function bindSpin(id, key) {
+    var btn = $(id);
+    btn.addEventListener("pointerdown", function (event) {
+      event.preventDefault();
+      btn.setPointerCapture(event.pointerId);
+      keys[key] = true;
+      commandMotion(true);
+      renderChrome();
+    });
+    function up() {
+      keys[key] = false;
+      renderChrome();
+      if (bitsNow() === 0) releaseMotion();
+      else commandMotion(true);
+    }
+    btn.addEventListener("pointerup", up);
+    btn.addEventListener("pointercancel", up);
+  }
+  bindSpin("spin-q", "Q");
+  bindSpin("spin-e", "E");
+  $("stop-now").addEventListener("click", function () {
+    keys = {};
+    stick.vx = 0;
+    stick.vy = 0;
+    centerKnob();
+    renderChrome();
+    releaseMotion();
+  });
+  $("modes").addEventListener("click", function (event) {
+    var btn = event.target.closest("[data-mode]");
+    if (!btn) return;
+    go(btn.getAttribute("data-mode"));
+  });
+  $("switches").addEventListener("click", function (event) {
+    var btn = event.target.closest("[data-toggle]");
+    if (!btn) return;
+    toggle(btn.getAttribute("data-toggle"));
+  });
+
+  function drawCar() {
+    var canvas = $("car");
+    var width = canvas.clientWidth;
+    var height = canvas.clientHeight;
+    if (!width || !height) return;
+    var ratio = window.devicePixelRatio || 1;
+    if (canvas.width !== Math.floor(width * ratio) || canvas.height !== Math.floor(height * ratio)) {
+      canvas.width = Math.floor(width * ratio);
+      canvas.height = Math.floor(height * ratio);
+    }
+    var ctx = canvas.getContext("2d");
+    ctx.setTransform(ratio, 0, 0, ratio, 0, 0);
+    ctx.clearRect(0, 0, width, height);
+    var cmd = twistFromBits(gcs.cmdBits);
+    var fresh = gcs.reported && (Date.now() - gcs.reported.at < 1200);
+    var shown = fresh ? gcs.reported : cmd;
+    var speeds = fresh ? gcs.reported.wheels : wheelsFromTwist(cmd);
+    var cx = width / 2;
+    var cy = height / 2 + 8;
+    var bodyW = Math.min(width, height) * 0.34;
+    var bodyH = bodyW * 1.35;
+    ctx.fillStyle = "#24352f";
+    ctx.strokeStyle = "#8fb9a4";
+    ctx.lineWidth = 2;
+    roundRect(ctx, cx - bodyW / 2, cy - bodyH / 2, bodyW, bodyH, 18);
+    ctx.fill();
+    ctx.stroke();
+    ctx.fillStyle = "#d7c4a2";
+    ctx.fillRect(cx - 10, cy - bodyH / 2 + 16, 20, 8);
+    var spots = [
+      [cx - bodyW / 2 - 8, cy - bodyH / 2 + 18],
+      [cx + bodyW / 2 - 16, cy - bodyH / 2 + 18],
+      [cx - bodyW / 2 - 8, cy + bodyH / 2 - 52],
+      [cx + bodyW / 2 - 16, cy + bodyH / 2 - 52]
+    ];
+    speeds.forEach(function (speed, index) {
+      ctx.fillStyle = speed > 0 ? "#1f7a4a" : speed < 0 ? "#8d3030" : "#31423c";
+      ctx.fillRect(spots[index][0], spots[index][1], 24, 40);
+      ctx.fillStyle = "#e7f2ec";
+      ctx.font = "12px Consolas, monospace";
+      ctx.textAlign = "center";
+      ctx.fillText(String(speed), spots[index][0] + 12, spots[index][1] + 25);
+    });
+    ctx.strokeStyle = "#e2a43a";
+    ctx.lineWidth = 3;
+    ctx.beginPath();
+    ctx.moveTo(cx, cy);
+    ctx.lineTo(cx + shown.vx * 42, cy - shown.vy * 42);
+    ctx.stroke();
+    if (shown.wz) {
+      ctx.strokeStyle = "#7fd3c4";
+      ctx.beginPath();
+      ctx.arc(cx, cy, 28, shown.wz > 0 ? Math.PI : 0, shown.wz > 0 ? Math.PI * 1.6 : -Math.PI * 0.6, shown.wz < 0);
+      ctx.stroke();
+    }
+  }
+  function roundRect(ctx, x, y, w, h, r) {
+    ctx.beginPath();
+    ctx.moveTo(x + r, y);
+    ctx.arcTo(x + w, y, x + w, y + h, r);
+    ctx.arcTo(x + w, y + h, x, y + h, r);
+    ctx.arcTo(x, y + h, x, y, r);
+    ctx.arcTo(x, y, x + w, y, r);
+    ctx.closePath();
+  }
+  function drawField() {
+    var canvas = $("field");
+    var width = canvas.clientWidth;
+    var height = canvas.clientHeight;
+    if (!width || !height) return;
+    var ratio = window.devicePixelRatio || 1;
+    if (canvas.width !== Math.floor(width * ratio) || canvas.height !== Math.floor(height * ratio)) {
+      canvas.width = Math.floor(width * ratio);
+      canvas.height = Math.floor(height * ratio);
+    }
+    var ctx = canvas.getContext("2d");
+    ctx.setTransform(ratio, 0, 0, ratio, 0, 0);
+    ctx.clearRect(0, 0, width, height);
+    var x70 = 70 / 160 * width;
+    var x90 = 90 / 160 * width;
+    ctx.fillStyle = "rgba(127, 211, 196, 0.08)";
+    ctx.fillRect(0, 0, x70, height);
+    ctx.fillStyle = "rgba(226, 164, 58, 0.10)";
+    ctx.fillRect(x70, 0, x90 - x70, height);
+    ctx.fillStyle = "rgba(255, 107, 107, 0.08)";
+    ctx.fillRect(x90, 0, width - x90, height);
+    ctx.fillStyle = "#93a79c";
+    ctx.font = "13px Microsoft YaHei, sans-serif";
+    ctx.fillText("左转", 12, 22);
+    ctx.fillText("直行", x70 + 8, 22);
+    ctx.fillText("右转", x90 + 12, 22);
+    if (!gcs.target) return;
+    var px = (gcs.target.x / 160) * width;
+    var py = (gcs.target.y / 120) * height;
+    ctx.strokeStyle = "#e2a43a";
+    ctx.lineWidth = 2;
+    ctx.beginPath();
+    ctx.arc(px, py, 10, 0, Math.PI * 2);
+    ctx.moveTo(px - 16, py);
+    ctx.lineTo(px + 16, py);
+    ctx.moveTo(px, py - 16);
+    ctx.lineTo(px, py + 16);
+    ctx.stroke();
+  }
+  function placeTarget(event) {
+    var rect = $("field").getBoundingClientRect();
+    var x = Math.round((event.clientX - rect.left) / rect.width * 160);
+    var y = Math.round((event.clientY - rect.top) / rect.height * 120);
+    x = Math.max(0, Math.min(160, x));
+    y = Math.max(0, Math.min(120, y));
+    sendTarget(x, y, true);
+  }
+  $("field").addEventListener("pointerdown", placeTarget);
+  function sendTarget(x, y, force) {
+    gcs.target = { x: x, y: y };
+    var line = x + "," + y + "\n";
+    $("target-line").textContent = line.replace("\n", "") + "  " + zone(x, y);
+    drawField();
+    var now = Date.now();
+    if (!force && now - lastVisionAt < 200) return;
+    if (!vision.writer) {
+      if (force) vision.log("muted", "未连接，未发送 " + line.replace("\n", "\\n"));
+      return;
+    }
+    lastVisionAt = now;
+    vision.write(Uint8Array.from(chars(line)), !force);
+  }
+  document.querySelectorAll("[data-target]").forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      var pair = btn.getAttribute("data-target").split(",");
+      sendTarget(Number(pair[0]), Number(pair[1]), true);
+    });
+  });
+
+  function typing(target) {
+    if (!target) return false;
+    var tag = target.tagName;
+    return tag === "INPUT" || tag === "TEXTAREA" || tag === "SELECT";
+  }
+  document.addEventListener("keydown", function (event) {
+    if (!$("keyboard").checked || typing(event.target) || event.repeat) return;
+    var key = event.key.toUpperCase();
+    if (key === "X" || event.code === "Space") {
+      event.preventDefault();
+      $("stop-now").click();
+      return;
+    }
+    if (!{ W: 1, A: 1, S: 1, D: 1, Q: 1, E: 1 }[key]) return;
+    event.preventDefault();
+    keys[key] = true;
+    commandMotion(true);
+    renderChrome();
+  });
+  document.addEventListener("keyup", function (event) {
+    var key = event.key.toUpperCase();
+    if (!keys[key]) return;
+    keys[key] = false;
+    renderChrome();
+    if (bitsNow() === 0) releaseMotion();
+    else commandMotion(true);
+  });
+  window.addEventListener("blur", function () {
+    keys = {};
+    endStick();
+    renderChrome();
+  });
+
+  function parseRaw(text, asHex) {
+    if (asHex) {
+      var parts = text.trim().split(/[\s,]+/).filter(Boolean);
+      if (!parts.length) return null;
+      var out = [];
+      var i;
+      for (i = 0; i < parts.length; i++) {
+        if (!/^[0-9a-fA-F]{1,2}$/.test(parts[i])) return null;
+        out.push(parseInt(parts[i], 16));
+      }
+      return Uint8Array.from(out);
+    }
+    return Uint8Array.from(chars(text));
+  }
+  function bindRaw(link, textId, hexId, nlId, sendId) {
+    $(sendId).addEventListener("click", function () {
+      var bytes = parseRaw($(textId).value, $(hexId).checked);
+      if (!bytes || !bytes.length) {
+        link.log("muted", "没有可发送的内容");
+        return;
+      }
+      if (nlId && $(nlId).checked) {
+        var withNl = new Uint8Array(bytes.length + 1);
+        withNl.set(bytes);
+        withNl[bytes.length] = 10;
+        bytes = withNl;
+      }
+      link.write(bytes, false);
+    });
+  }
+  bindRaw(remote, "remote-raw", "remote-hex", "", "remote-raw-send");
+  bindRaw(vision, "vision-raw", "vision-hex", "vision-nl", "vision-raw-send");
+  $("remote-clear").addEventListener("click", function () { $("remote-log").textContent = ""; });
+  $("vision-clear").addEventListener("click", function () { $("vision-log").textContent = ""; });
+  $("align").addEventListener("click", function () {
+    gcs.mode = "home";
+    gcs.ultra = false;
+    gcs.servo = false;
+    gcs.camera = false;
+    gcs.bt = true;
+    gcs.cmdBits = 0;
+    keys = {};
+    stick.vx = 0;
+    stick.vy = 0;
+    centerKnob();
+    renderChrome();
+    renderReadout();
+    remote.log("muted", "本站状态已按上电初始值对齐，没有向车发送");
+  });
+  $("remote-connect").addEventListener("click", function () {
+    if (remote.port) remote.close();
+    else remote.connect();
+  });
+  $("vision-connect").addEventListener("click", function () {
+    if (vision.port) vision.close();
+    else vision.connect();
+  });
+  $("fullscreen").addEventListener("click", function () {
+    if (document.fullscreenElement) document.exitFullscreen();
+    else document.documentElement.requestFullscreen();
+  });
+
+  setInterval(function () {
+    if (bitsNow()) commandMotion(false);
+    if (gcs.reported) renderReadout();
+  }, 40);
+  setInterval(function () {
+    if (!$("vision-lock").checked || !gcs.target) return;
+    sendTarget(gcs.target.x, gcs.target.y, false);
+  }, 40);
+  function paint() {
+    drawCar();
+    drawField();
+    requestAnimationFrame(paint);
+  }
+  requestAnimationFrame(paint);
+  window.addEventListener("resize", function () { drawCar(); drawField(); });
+  renderChrome();
+  renderReadout();
+
+  if (navigator.serviceWorker && window.isSecureContext) {
+    navigator.serviceWorker.register("sw.js").catch(function () {});
+  }
+})();
+</script>
+</body>
+</html>

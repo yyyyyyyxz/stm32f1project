@@ -20,6 +20,7 @@
 /*                                DECLARATION                                 */
 /*----------------------------------------------------------------------------*/
 static TIM_HandleTypeDef s_tim2;
+static uint8_t s_angle = 90U;
 
 /*----------------------------------------------------------------------------*/
 /*                                   DATA                                     */
@@ -85,7 +86,19 @@ void Sg90_SetAngle(uint8_t angle)
     }
 
     pulse = (uint16_t)(((uint16_t)angle * 2000U) / 180U + 500U);
+    s_angle = angle;
     __HAL_TIM_SET_COMPARE(&s_tim2, TIM_CHANNEL_2, pulse);
+}
+
+/**
+ * 功能: 读取最近一次角度
+ * 参数: None
+ * 返回: 0~180
+ * 说明: 上电默认 90 度
+ */
+uint8_t Sg90_GetAngle(void)
+{
+    return s_angle;
 }
 
 /*----------------------------------------------------------------------------*/

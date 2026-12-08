@@ -1,7 +1,7 @@
 [
     {
-        "directory": "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project",
-        "file": "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/BSP/CAR/car.c",
+        "directory": "D:/Code/aa/stm32f1project",
+        "file": "D:/Code/aa/stm32f1project/Drives/BSP/CAR/car.c",
         "arguments": [
             "D:/Downloads/App/arm-gnu-toolchain/bin/arm-none-eabi-gcc.exe",
             "-mcpu=cortex-m3",
@@ -11,19 +11,19 @@
             "-DUSE_HAL_DRIVER",
             "-DSTM32F103xB",
             "-D__STDC_LIMIT_MACROS",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/User",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/CMSIS/Include",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/CMSIS/Device/ST/STM32F1xx/Include",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/STM32F1xx_HAL_Driver/Inc",
+            "-ID:/Code/aa/stm32f1project",
+            "-ID:/Code/aa/stm32f1project/User",
+            "-ID:/Code/aa/stm32f1project/Drives",
+            "-ID:/Code/aa/stm32f1project/Drives/CMSIS/Include",
+            "-ID:/Code/aa/stm32f1project/Drives/CMSIS/Device/ST/STM32F1xx/Include",
+            "-ID:/Code/aa/stm32f1project/Drives/STM32F1xx_HAL_Driver/Inc",
             "-c",
-            "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/BSP/CAR/car.c"
+            "D:/Code/aa/stm32f1project/Drives/BSP/CAR/car.c"
         ]
     },
     {
-        "directory": "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project",
-        "file": "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/BSP/HCSR04/hcsr04.c",
+        "directory": "D:/Code/aa/stm32f1project",
+        "file": "D:/Code/aa/stm32f1project/Drives/BSP/HCSR04/hcsr04.c",
         "arguments": [
             "D:/Downloads/App/arm-gnu-toolchain/bin/arm-none-eabi-gcc.exe",
             "-mcpu=cortex-m3",
@@ -33,19 +33,19 @@
             "-DUSE_HAL_DRIVER",
             "-DSTM32F103xB",
             "-D__STDC_LIMIT_MACROS",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/User",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/CMSIS/Include",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/CMSIS/Device/ST/STM32F1xx/Include",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/STM32F1xx_HAL_Driver/Inc",
+            "-ID:/Code/aa/stm32f1project",
+            "-ID:/Code/aa/stm32f1project/User",
+            "-ID:/Code/aa/stm32f1project/Drives",
+            "-ID:/Code/aa/stm32f1project/Drives/CMSIS/Include",
+            "-ID:/Code/aa/stm32f1project/Drives/CMSIS/Device/ST/STM32F1xx/Include",
+            "-ID:/Code/aa/stm32f1project/Drives/STM32F1xx_HAL_Driver/Inc",
             "-c",
-            "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/BSP/HCSR04/hcsr04.c"
+            "D:/Code/aa/stm32f1project/Drives/BSP/HCSR04/hcsr04.c"
         ]
     },
     {
-        "directory": "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project",
-        "file": "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/BSP/KEY/key.c",
+        "directory": "D:/Code/aa/stm32f1project",
+        "file": "D:/Code/aa/stm32f1project/Drives/BSP/KEY/key.c",
         "arguments": [
             "D:/Downloads/App/arm-gnu-toolchain/bin/arm-none-eabi-gcc.exe",
             "-mcpu=cortex-m3",
@@ -55,19 +55,19 @@
             "-DUSE_HAL_DRIVER",
             "-DSTM32F103xB",
             "-D__STDC_LIMIT_MACROS",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/User",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/CMSIS/Include",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/CMSIS/Device/ST/STM32F1xx/Include",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/STM32F1xx_HAL_Driver/Inc",
+            "-ID:/Code/aa/stm32f1project",
+            "-ID:/Code/aa/stm32f1project/User",
+            "-ID:/Code/aa/stm32f1project/Drives",
+            "-ID:/Code/aa/stm32f1project/Drives/CMSIS/Include",
+            "-ID:/Code/aa/stm32f1project/Drives/CMSIS/Device/ST/STM32F1xx/Include",
+            "-ID:/Code/aa/stm32f1project/Drives/STM32F1xx_HAL_Driver/Inc",
             "-c",
-            "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/BSP/KEY/key.c"
+            "D:/Code/aa/stm32f1project/Drives/BSP/KEY/key.c"
         ]
     },
     {
-        "directory": "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project",
-        "file": "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/BSP/LED/led.c",
+        "directory": "D:/Code/aa/stm32f1project",
+        "file": "D:/Code/aa/stm32f1project/Drives/BSP/LED/led.c",
         "arguments": [
             "D:/Downloads/App/arm-gnu-toolchain/bin/arm-none-eabi-gcc.exe",
             "-mcpu=cortex-m3",
@@ -77,19 +77,19 @@
             "-DUSE_HAL_DRIVER",
             "-DSTM32F103xB",
             "-D__STDC_LIMIT_MACROS",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/User",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/CMSIS/Include",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/CMSIS/Device/ST/STM32F1xx/Include",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/STM32F1xx_HAL_Driver/Inc",
+            "-ID:/Code/aa/stm32f1project",
+            "-ID:/Code/aa/stm32f1project/User",
+            "-ID:/Code/aa/stm32f1project/Drives",
+            "-ID:/Code/aa/stm32f1project/Drives/CMSIS/Include",
+            "-ID:/Code/aa/stm32f1project/Drives/CMSIS/Device/ST/STM32F1xx/Include",
+            "-ID:/Code/aa/stm32f1project/Drives/STM32F1xx_HAL_Driver/Inc",
             "-c",
-            "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/BSP/LED/led.c"
+            "D:/Code/aa/stm32f1project/Drives/BSP/LED/led.c"
         ]
     },
     {
-        "directory": "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project",
-        "file": "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/BSP/MOTOR/motor.c",
+        "directory": "D:/Code/aa/stm32f1project",
+        "file": "D:/Code/aa/stm32f1project/Drives/BSP/MOTOR/motor.c",
         "arguments": [
             "D:/Downloads/App/arm-gnu-toolchain/bin/arm-none-eabi-gcc.exe",
             "-mcpu=cortex-m3",
@@ -99,19 +99,19 @@
             "-DUSE_HAL_DRIVER",
             "-DSTM32F103xB",
             "-D__STDC_LIMIT_MACROS",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/User",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/CMSIS/Include",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/CMSIS/Device/ST/STM32F1xx/Include",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/STM32F1xx_HAL_Driver/Inc",
+            "-ID:/Code/aa/stm32f1project",
+            "-ID:/Code/aa/stm32f1project/User",
+            "-ID:/Code/aa/stm32f1project/Drives",
+            "-ID:/Code/aa/stm32f1project/Drives/CMSIS/Include",
+            "-ID:/Code/aa/stm32f1project/Drives/CMSIS/Device/ST/STM32F1xx/Include",
+            "-ID:/Code/aa/stm32f1project/Drives/STM32F1xx_HAL_Driver/Inc",
             "-c",
-            "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/BSP/MOTOR/motor.c"
+            "D:/Code/aa/stm32f1project/Drives/BSP/MOTOR/motor.c"
         ]
     },
     {
-        "directory": "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project",
-        "file": "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/BSP/OLED/oled.c",
+        "directory": "D:/Code/aa/stm32f1project",
+        "file": "D:/Code/aa/stm32f1project/Drives/BSP/OLED/oled.c",
         "arguments": [
             "D:/Downloads/App/arm-gnu-toolchain/bin/arm-none-eabi-gcc.exe",
             "-mcpu=cortex-m3",
@@ -121,19 +121,19 @@
             "-DUSE_HAL_DRIVER",
             "-DSTM32F103xB",
             "-D__STDC_LIMIT_MACROS",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/User",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/CMSIS/Include",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/CMSIS/Device/ST/STM32F1xx/Include",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/STM32F1xx_HAL_Driver/Inc",
+            "-ID:/Code/aa/stm32f1project",
+            "-ID:/Code/aa/stm32f1project/User",
+            "-ID:/Code/aa/stm32f1project/Drives",
+            "-ID:/Code/aa/stm32f1project/Drives/CMSIS/Include",
+            "-ID:/Code/aa/stm32f1project/Drives/CMSIS/Device/ST/STM32F1xx/Include",
+            "-ID:/Code/aa/stm32f1project/Drives/STM32F1xx_HAL_Driver/Inc",
             "-c",
-            "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/BSP/OLED/oled.c"
+            "D:/Code/aa/stm32f1project/Drives/BSP/OLED/oled.c"
         ]
     },
     {
-        "directory": "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project",
-        "file": "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/BSP/OLED/oled_font.c",
+        "directory": "D:/Code/aa/stm32f1project",
+        "file": "D:/Code/aa/stm32f1project/Drives/BSP/OLED/oled_font.c",
         "arguments": [
             "D:/Downloads/App/arm-gnu-toolchain/bin/arm-none-eabi-gcc.exe",
             "-mcpu=cortex-m3",
@@ -143,19 +143,19 @@
             "-DUSE_HAL_DRIVER",
             "-DSTM32F103xB",
             "-D__STDC_LIMIT_MACROS",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/User",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/CMSIS/Include",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/CMSIS/Device/ST/STM32F1xx/Include",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/STM32F1xx_HAL_Driver/Inc",
+            "-ID:/Code/aa/stm32f1project",
+            "-ID:/Code/aa/stm32f1project/User",
+            "-ID:/Code/aa/stm32f1project/Drives",
+            "-ID:/Code/aa/stm32f1project/Drives/CMSIS/Include",
+            "-ID:/Code/aa/stm32f1project/Drives/CMSIS/Device/ST/STM32F1xx/Include",
+            "-ID:/Code/aa/stm32f1project/Drives/STM32F1xx_HAL_Driver/Inc",
             "-c",
-            "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/BSP/OLED/oled_font.c"
+            "D:/Code/aa/stm32f1project/Drives/BSP/OLED/oled_font.c"
         ]
     },
     {
-        "directory": "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project",
-        "file": "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/BSP/SG90/sg90.c",
+        "directory": "D:/Code/aa/stm32f1project",
+        "file": "D:/Code/aa/stm32f1project/Drives/BSP/SG90/sg90.c",
         "arguments": [
             "D:/Downloads/App/arm-gnu-toolchain/bin/arm-none-eabi-gcc.exe",
             "-mcpu=cortex-m3",
@@ -165,19 +165,19 @@
             "-DUSE_HAL_DRIVER",
             "-DSTM32F103xB",
             "-D__STDC_LIMIT_MACROS",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/User",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/CMSIS/Include",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/CMSIS/Device/ST/STM32F1xx/Include",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/STM32F1xx_HAL_Driver/Inc",
+            "-ID:/Code/aa/stm32f1project",
+            "-ID:/Code/aa/stm32f1project/User",
+            "-ID:/Code/aa/stm32f1project/Drives",
+            "-ID:/Code/aa/stm32f1project/Drives/CMSIS/Include",
+            "-ID:/Code/aa/stm32f1project/Drives/CMSIS/Device/ST/STM32F1xx/Include",
+            "-ID:/Code/aa/stm32f1project/Drives/STM32F1xx_HAL_Driver/Inc",
             "-c",
-            "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/BSP/SG90/sg90.c"
+            "D:/Code/aa/stm32f1project/Drives/BSP/SG90/sg90.c"
         ]
     },
     {
-        "directory": "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project",
-        "file": "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/BSP/TIM/tim.c",
+        "directory": "D:/Code/aa/stm32f1project",
+        "file": "D:/Code/aa/stm32f1project/Drives/BSP/TIM/tim.c",
         "arguments": [
             "D:/Downloads/App/arm-gnu-toolchain/bin/arm-none-eabi-gcc.exe",
             "-mcpu=cortex-m3",
@@ -187,19 +187,19 @@
             "-DUSE_HAL_DRIVER",
             "-DSTM32F103xB",
             "-D__STDC_LIMIT_MACROS",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/User",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/CMSIS/Include",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/CMSIS/Device/ST/STM32F1xx/Include",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/STM32F1xx_HAL_Driver/Inc",
+            "-ID:/Code/aa/stm32f1project",
+            "-ID:/Code/aa/stm32f1project/User",
+            "-ID:/Code/aa/stm32f1project/Drives",
+            "-ID:/Code/aa/stm32f1project/Drives/CMSIS/Include",
+            "-ID:/Code/aa/stm32f1project/Drives/CMSIS/Device/ST/STM32F1xx/Include",
+            "-ID:/Code/aa/stm32f1project/Drives/STM32F1xx_HAL_Driver/Inc",
             "-c",
-            "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/BSP/TIM/tim.c"
+            "D:/Code/aa/stm32f1project/Drives/BSP/TIM/tim.c"
         ]
     },
     {
-        "directory": "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project",
-        "file": "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/BSP/USART/usart.c",
+        "directory": "D:/Code/aa/stm32f1project",
+        "file": "D:/Code/aa/stm32f1project/Drives/BSP/USART/usart.c",
         "arguments": [
             "D:/Downloads/App/arm-gnu-toolchain/bin/arm-none-eabi-gcc.exe",
             "-mcpu=cortex-m3",
@@ -209,19 +209,19 @@
             "-DUSE_HAL_DRIVER",
             "-DSTM32F103xB",
             "-D__STDC_LIMIT_MACROS",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/User",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/CMSIS/Include",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/CMSIS/Device/ST/STM32F1xx/Include",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/STM32F1xx_HAL_Driver/Inc",
+            "-ID:/Code/aa/stm32f1project",
+            "-ID:/Code/aa/stm32f1project/User",
+            "-ID:/Code/aa/stm32f1project/Drives",
+            "-ID:/Code/aa/stm32f1project/Drives/CMSIS/Include",
+            "-ID:/Code/aa/stm32f1project/Drives/CMSIS/Device/ST/STM32F1xx/Include",
+            "-ID:/Code/aa/stm32f1project/Drives/STM32F1xx_HAL_Driver/Inc",
             "-c",
-            "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/BSP/USART/usart.c"
+            "D:/Code/aa/stm32f1project/Drives/BSP/USART/usart.c"
         ]
     },
     {
-        "directory": "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project",
-        "file": "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/BSP/VISION/vision.c",
+        "directory": "D:/Code/aa/stm32f1project",
+        "file": "D:/Code/aa/stm32f1project/Drives/BSP/VISION/vision.c",
         "arguments": [
             "D:/Downloads/App/arm-gnu-toolchain/bin/arm-none-eabi-gcc.exe",
             "-mcpu=cortex-m3",
@@ -231,19 +231,19 @@
             "-DUSE_HAL_DRIVER",
             "-DSTM32F103xB",
             "-D__STDC_LIMIT_MACROS",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/User",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/CMSIS/Include",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/CMSIS/Device/ST/STM32F1xx/Include",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/STM32F1xx_HAL_Driver/Inc",
+            "-ID:/Code/aa/stm32f1project",
+            "-ID:/Code/aa/stm32f1project/User",
+            "-ID:/Code/aa/stm32f1project/Drives",
+            "-ID:/Code/aa/stm32f1project/Drives/CMSIS/Include",
+            "-ID:/Code/aa/stm32f1project/Drives/CMSIS/Device/ST/STM32F1xx/Include",
+            "-ID:/Code/aa/stm32f1project/Drives/STM32F1xx_HAL_Driver/Inc",
             "-c",
-            "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/BSP/VISION/vision.c"
+            "D:/Code/aa/stm32f1project/Drives/BSP/VISION/vision.c"
         ]
     },
     {
-        "directory": "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project",
-        "file": "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal.c",
+        "directory": "D:/Code/aa/stm32f1project",
+        "file": "D:/Code/aa/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal.c",
         "arguments": [
             "D:/Downloads/App/arm-gnu-toolchain/bin/arm-none-eabi-gcc.exe",
             "-mcpu=cortex-m3",
@@ -253,19 +253,19 @@
             "-DUSE_HAL_DRIVER",
             "-DSTM32F103xB",
             "-D__STDC_LIMIT_MACROS",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/User",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/CMSIS/Include",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/CMSIS/Device/ST/STM32F1xx/Include",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/STM32F1xx_HAL_Driver/Inc",
+            "-ID:/Code/aa/stm32f1project",
+            "-ID:/Code/aa/stm32f1project/User",
+            "-ID:/Code/aa/stm32f1project/Drives",
+            "-ID:/Code/aa/stm32f1project/Drives/CMSIS/Include",
+            "-ID:/Code/aa/stm32f1project/Drives/CMSIS/Device/ST/STM32F1xx/Include",
+            "-ID:/Code/aa/stm32f1project/Drives/STM32F1xx_HAL_Driver/Inc",
             "-c",
-            "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal.c"
+            "D:/Code/aa/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal.c"
         ]
     },
     {
-        "directory": "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project",
-        "file": "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_adc.c",
+        "directory": "D:/Code/aa/stm32f1project",
+        "file": "D:/Code/aa/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_adc.c",
         "arguments": [
             "D:/Downloads/App/arm-gnu-toolchain/bin/arm-none-eabi-gcc.exe",
             "-mcpu=cortex-m3",
@@ -275,19 +275,19 @@
             "-DUSE_HAL_DRIVER",
             "-DSTM32F103xB",
             "-D__STDC_LIMIT_MACROS",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/User",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/CMSIS/Include",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/CMSIS/Device/ST/STM32F1xx/Include",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/STM32F1xx_HAL_Driver/Inc",
+            "-ID:/Code/aa/stm32f1project",
+            "-ID:/Code/aa/stm32f1project/User",
+            "-ID:/Code/aa/stm32f1project/Drives",
+            "-ID:/Code/aa/stm32f1project/Drives/CMSIS/Include",
+            "-ID:/Code/aa/stm32f1project/Drives/CMSIS/Device/ST/STM32F1xx/Include",
+            "-ID:/Code/aa/stm32f1project/Drives/STM32F1xx_HAL_Driver/Inc",
             "-c",
-            "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_adc.c"
+            "D:/Code/aa/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_adc.c"
         ]
     },
     {
-        "directory": "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project",
-        "file": "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_adc_ex.c",
+        "directory": "D:/Code/aa/stm32f1project",
+        "file": "D:/Code/aa/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_adc_ex.c",
         "arguments": [
             "D:/Downloads/App/arm-gnu-toolchain/bin/arm-none-eabi-gcc.exe",
             "-mcpu=cortex-m3",
@@ -297,19 +297,19 @@
             "-DUSE_HAL_DRIVER",
             "-DSTM32F103xB",
             "-D__STDC_LIMIT_MACROS",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/User",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/CMSIS/Include",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/CMSIS/Device/ST/STM32F1xx/Include",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/STM32F1xx_HAL_Driver/Inc",
+            "-ID:/Code/aa/stm32f1project",
+            "-ID:/Code/aa/stm32f1project/User",
+            "-ID:/Code/aa/stm32f1project/Drives",
+            "-ID:/Code/aa/stm32f1project/Drives/CMSIS/Include",
+            "-ID:/Code/aa/stm32f1project/Drives/CMSIS/Device/ST/STM32F1xx/Include",
+            "-ID:/Code/aa/stm32f1project/Drives/STM32F1xx_HAL_Driver/Inc",
             "-c",
-            "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_adc_ex.c"
+            "D:/Code/aa/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_adc_ex.c"
         ]
     },
     {
-        "directory": "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project",
-        "file": "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_can.c",
+        "directory": "D:/Code/aa/stm32f1project",
+        "file": "D:/Code/aa/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_can.c",
         "arguments": [
             "D:/Downloads/App/arm-gnu-toolchain/bin/arm-none-eabi-gcc.exe",
             "-mcpu=cortex-m3",
@@ -319,19 +319,19 @@
             "-DUSE_HAL_DRIVER",
             "-DSTM32F103xB",
             "-D__STDC_LIMIT_MACROS",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/User",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/CMSIS/Include",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/CMSIS/Device/ST/STM32F1xx/Include",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/STM32F1xx_HAL_Driver/Inc",
+            "-ID:/Code/aa/stm32f1project",
+            "-ID:/Code/aa/stm32f1project/User",
+            "-ID:/Code/aa/stm32f1project/Drives",
+            "-ID:/Code/aa/stm32f1project/Drives/CMSIS/Include",
+            "-ID:/Code/aa/stm32f1project/Drives/CMSIS/Device/ST/STM32F1xx/Include",
+            "-ID:/Code/aa/stm32f1project/Drives/STM32F1xx_HAL_Driver/Inc",
             "-c",
-            "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_can.c"
+            "D:/Code/aa/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_can.c"
         ]
     },
     {
-        "directory": "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project",
-        "file": "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_cec.c",
+        "directory": "D:/Code/aa/stm32f1project",
+        "file": "D:/Code/aa/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_cec.c",
         "arguments": [
             "D:/Downloads/App/arm-gnu-toolchain/bin/arm-none-eabi-gcc.exe",
             "-mcpu=cortex-m3",
@@ -341,19 +341,19 @@
             "-DUSE_HAL_DRIVER",
             "-DSTM32F103xB",
             "-D__STDC_LIMIT_MACROS",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/User",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/CMSIS/Include",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/CMSIS/Device/ST/STM32F1xx/Include",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/STM32F1xx_HAL_Driver/Inc",
+            "-ID:/Code/aa/stm32f1project",
+            "-ID:/Code/aa/stm32f1project/User",
+            "-ID:/Code/aa/stm32f1project/Drives",
+            "-ID:/Code/aa/stm32f1project/Drives/CMSIS/Include",
+            "-ID:/Code/aa/stm32f1project/Drives/CMSIS/Device/ST/STM32F1xx/Include",
+            "-ID:/Code/aa/stm32f1project/Drives/STM32F1xx_HAL_Driver/Inc",
             "-c",
-            "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_cec.c"
+            "D:/Code/aa/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_cec.c"
         ]
     },
     {
-        "directory": "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project",
-        "file": "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_cortex.c",
+        "directory": "D:/Code/aa/stm32f1project",
+        "file": "D:/Code/aa/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_cortex.c",
         "arguments": [
             "D:/Downloads/App/arm-gnu-toolchain/bin/arm-none-eabi-gcc.exe",
             "-mcpu=cortex-m3",
@@ -363,19 +363,19 @@
             "-DUSE_HAL_DRIVER",
             "-DSTM32F103xB",
             "-D__STDC_LIMIT_MACROS",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/User",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/CMSIS/Include",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/CMSIS/Device/ST/STM32F1xx/Include",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/STM32F1xx_HAL_Driver/Inc",
+            "-ID:/Code/aa/stm32f1project",
+            "-ID:/Code/aa/stm32f1project/User",
+            "-ID:/Code/aa/stm32f1project/Drives",
+            "-ID:/Code/aa/stm32f1project/Drives/CMSIS/Include",
+            "-ID:/Code/aa/stm32f1project/Drives/CMSIS/Device/ST/STM32F1xx/Include",
+            "-ID:/Code/aa/stm32f1project/Drives/STM32F1xx_HAL_Driver/Inc",
             "-c",
-            "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_cortex.c"
+            "D:/Code/aa/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_cortex.c"
         ]
     },
     {
-        "directory": "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project",
-        "file": "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_crc.c",
+        "directory": "D:/Code/aa/stm32f1project",
+        "file": "D:/Code/aa/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_crc.c",
         "arguments": [
             "D:/Downloads/App/arm-gnu-toolchain/bin/arm-none-eabi-gcc.exe",
             "-mcpu=cortex-m3",
@@ -385,19 +385,19 @@
             "-DUSE_HAL_DRIVER",
             "-DSTM32F103xB",
             "-D__STDC_LIMIT_MACROS",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/User",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/CMSIS/Include",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/CMSIS/Device/ST/STM32F1xx/Include",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/STM32F1xx_HAL_Driver/Inc",
+            "-ID:/Code/aa/stm32f1project",
+            "-ID:/Code/aa/stm32f1project/User",
+            "-ID:/Code/aa/stm32f1project/Drives",
+            "-ID:/Code/aa/stm32f1project/Drives/CMSIS/Include",
+            "-ID:/Code/aa/stm32f1project/Drives/CMSIS/Device/ST/STM32F1xx/Include",
+            "-ID:/Code/aa/stm32f1project/Drives/STM32F1xx_HAL_Driver/Inc",
             "-c",
-            "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_crc.c"
+            "D:/Code/aa/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_crc.c"
         ]
     },
     {
-        "directory": "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project",
-        "file": "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_dac.c",
+        "directory": "D:/Code/aa/stm32f1project",
+        "file": "D:/Code/aa/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_dac.c",
         "arguments": [
             "D:/Downloads/App/arm-gnu-toolchain/bin/arm-none-eabi-gcc.exe",
             "-mcpu=cortex-m3",
@@ -407,19 +407,19 @@
             "-DUSE_HAL_DRIVER",
             "-DSTM32F103xB",
             "-D__STDC_LIMIT_MACROS",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/User",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/CMSIS/Include",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/CMSIS/Device/ST/STM32F1xx/Include",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/STM32F1xx_HAL_Driver/Inc",
+            "-ID:/Code/aa/stm32f1project",
+            "-ID:/Code/aa/stm32f1project/User",
+            "-ID:/Code/aa/stm32f1project/Drives",
+            "-ID:/Code/aa/stm32f1project/Drives/CMSIS/Include",
+            "-ID:/Code/aa/stm32f1project/Drives/CMSIS/Device/ST/STM32F1xx/Include",
+            "-ID:/Code/aa/stm32f1project/Drives/STM32F1xx_HAL_Driver/Inc",
             "-c",
-            "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_dac.c"
+            "D:/Code/aa/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_dac.c"
         ]
     },
     {
-        "directory": "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project",
-        "file": "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_dac_ex.c",
+        "directory": "D:/Code/aa/stm32f1project",
+        "file": "D:/Code/aa/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_dac_ex.c",
         "arguments": [
             "D:/Downloads/App/arm-gnu-toolchain/bin/arm-none-eabi-gcc.exe",
             "-mcpu=cortex-m3",
@@ -429,19 +429,19 @@
             "-DUSE_HAL_DRIVER",
             "-DSTM32F103xB",
             "-D__STDC_LIMIT_MACROS",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/User",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/CMSIS/Include",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/CMSIS/Device/ST/STM32F1xx/Include",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/STM32F1xx_HAL_Driver/Inc",
+            "-ID:/Code/aa/stm32f1project",
+            "-ID:/Code/aa/stm32f1project/User",
+            "-ID:/Code/aa/stm32f1project/Drives",
+            "-ID:/Code/aa/stm32f1project/Drives/CMSIS/Include",
+            "-ID:/Code/aa/stm32f1project/Drives/CMSIS/Device/ST/STM32F1xx/Include",
+            "-ID:/Code/aa/stm32f1project/Drives/STM32F1xx_HAL_Driver/Inc",
             "-c",
-            "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_dac_ex.c"
+            "D:/Code/aa/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_dac_ex.c"
         ]
     },
     {
-        "directory": "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project",
-        "file": "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_dma.c",
+        "directory": "D:/Code/aa/stm32f1project",
+        "file": "D:/Code/aa/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_dma.c",
         "arguments": [
             "D:/Downloads/App/arm-gnu-toolchain/bin/arm-none-eabi-gcc.exe",
             "-mcpu=cortex-m3",
@@ -451,19 +451,19 @@
             "-DUSE_HAL_DRIVER",
             "-DSTM32F103xB",
             "-D__STDC_LIMIT_MACROS",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/User",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/CMSIS/Include",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/CMSIS/Device/ST/STM32F1xx/Include",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/STM32F1xx_HAL_Driver/Inc",
+            "-ID:/Code/aa/stm32f1project",
+            "-ID:/Code/aa/stm32f1project/User",
+            "-ID:/Code/aa/stm32f1project/Drives",
+            "-ID:/Code/aa/stm32f1project/Drives/CMSIS/Include",
+            "-ID:/Code/aa/stm32f1project/Drives/CMSIS/Device/ST/STM32F1xx/Include",
+            "-ID:/Code/aa/stm32f1project/Drives/STM32F1xx_HAL_Driver/Inc",
             "-c",
-            "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_dma.c"
+            "D:/Code/aa/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_dma.c"
         ]
     },
     {
-        "directory": "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project",
-        "file": "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_eth.c",
+        "directory": "D:/Code/aa/stm32f1project",
+        "file": "D:/Code/aa/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_eth.c",
         "arguments": [
             "D:/Downloads/App/arm-gnu-toolchain/bin/arm-none-eabi-gcc.exe",
             "-mcpu=cortex-m3",
@@ -473,19 +473,19 @@
             "-DUSE_HAL_DRIVER",
             "-DSTM32F103xB",
             "-D__STDC_LIMIT_MACROS",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/User",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/CMSIS/Include",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/CMSIS/Device/ST/STM32F1xx/Include",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/STM32F1xx_HAL_Driver/Inc",
+            "-ID:/Code/aa/stm32f1project",
+            "-ID:/Code/aa/stm32f1project/User",
+            "-ID:/Code/aa/stm32f1project/Drives",
+            "-ID:/Code/aa/stm32f1project/Drives/CMSIS/Include",
+            "-ID:/Code/aa/stm32f1project/Drives/CMSIS/Device/ST/STM32F1xx/Include",
+            "-ID:/Code/aa/stm32f1project/Drives/STM32F1xx_HAL_Driver/Inc",
             "-c",
-            "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_eth.c"
+            "D:/Code/aa/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_eth.c"
         ]
     },
     {
-        "directory": "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project",
-        "file": "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_exti.c",
+        "directory": "D:/Code/aa/stm32f1project",
+        "file": "D:/Code/aa/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_exti.c",
         "arguments": [
             "D:/Downloads/App/arm-gnu-toolchain/bin/arm-none-eabi-gcc.exe",
             "-mcpu=cortex-m3",
@@ -495,19 +495,19 @@
             "-DUSE_HAL_DRIVER",
             "-DSTM32F103xB",
             "-D__STDC_LIMIT_MACROS",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/User",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/CMSIS/Include",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/CMSIS/Device/ST/STM32F1xx/Include",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/STM32F1xx_HAL_Driver/Inc",
+            "-ID:/Code/aa/stm32f1project",
+            "-ID:/Code/aa/stm32f1project/User",
+            "-ID:/Code/aa/stm32f1project/Drives",
+            "-ID:/Code/aa/stm32f1project/Drives/CMSIS/Include",
+            "-ID:/Code/aa/stm32f1project/Drives/CMSIS/Device/ST/STM32F1xx/Include",
+            "-ID:/Code/aa/stm32f1project/Drives/STM32F1xx_HAL_Driver/Inc",
             "-c",
-            "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_exti.c"
+            "D:/Code/aa/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_exti.c"
         ]
     },
     {
-        "directory": "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project",
-        "file": "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_flash.c",
+        "directory": "D:/Code/aa/stm32f1project",
+        "file": "D:/Code/aa/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_flash.c",
         "arguments": [
             "D:/Downloads/App/arm-gnu-toolchain/bin/arm-none-eabi-gcc.exe",
             "-mcpu=cortex-m3",
@@ -517,19 +517,19 @@
             "-DUSE_HAL_DRIVER",
             "-DSTM32F103xB",
             "-D__STDC_LIMIT_MACROS",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/User",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/CMSIS/Include",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/CMSIS/Device/ST/STM32F1xx/Include",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/STM32F1xx_HAL_Driver/Inc",
+            "-ID:/Code/aa/stm32f1project",
+            "-ID:/Code/aa/stm32f1project/User",
+            "-ID:/Code/aa/stm32f1project/Drives",
+            "-ID:/Code/aa/stm32f1project/Drives/CMSIS/Include",
+            "-ID:/Code/aa/stm32f1project/Drives/CMSIS/Device/ST/STM32F1xx/Include",
+            "-ID:/Code/aa/stm32f1project/Drives/STM32F1xx_HAL_Driver/Inc",
             "-c",
-            "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_flash.c"
+            "D:/Code/aa/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_flash.c"
         ]
     },
     {
-        "directory": "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project",
-        "file": "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_flash_ex.c",
+        "directory": "D:/Code/aa/stm32f1project",
+        "file": "D:/Code/aa/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_flash_ex.c",
         "arguments": [
             "D:/Downloads/App/arm-gnu-toolchain/bin/arm-none-eabi-gcc.exe",
             "-mcpu=cortex-m3",
@@ -539,19 +539,19 @@
             "-DUSE_HAL_DRIVER",
             "-DSTM32F103xB",
             "-D__STDC_LIMIT_MACROS",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/User",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/CMSIS/Include",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/CMSIS/Device/ST/STM32F1xx/Include",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/STM32F1xx_HAL_Driver/Inc",
+            "-ID:/Code/aa/stm32f1project",
+            "-ID:/Code/aa/stm32f1project/User",
+            "-ID:/Code/aa/stm32f1project/Drives",
+            "-ID:/Code/aa/stm32f1project/Drives/CMSIS/Include",
+            "-ID:/Code/aa/stm32f1project/Drives/CMSIS/Device/ST/STM32F1xx/Include",
+            "-ID:/Code/aa/stm32f1project/Drives/STM32F1xx_HAL_Driver/Inc",
             "-c",
-            "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_flash_ex.c"
+            "D:/Code/aa/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_flash_ex.c"
         ]
     },
     {
-        "directory": "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project",
-        "file": "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_gpio.c",
+        "directory": "D:/Code/aa/stm32f1project",
+        "file": "D:/Code/aa/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_gpio.c",
         "arguments": [
             "D:/Downloads/App/arm-gnu-toolchain/bin/arm-none-eabi-gcc.exe",
             "-mcpu=cortex-m3",
@@ -561,19 +561,19 @@
             "-DUSE_HAL_DRIVER",
             "-DSTM32F103xB",
             "-D__STDC_LIMIT_MACROS",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/User",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/CMSIS/Include",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/CMSIS/Device/ST/STM32F1xx/Include",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/STM32F1xx_HAL_Driver/Inc",
+            "-ID:/Code/aa/stm32f1project",
+            "-ID:/Code/aa/stm32f1project/User",
+            "-ID:/Code/aa/stm32f1project/Drives",
+            "-ID:/Code/aa/stm32f1project/Drives/CMSIS/Include",
+            "-ID:/Code/aa/stm32f1project/Drives/CMSIS/Device/ST/STM32F1xx/Include",
+            "-ID:/Code/aa/stm32f1project/Drives/STM32F1xx_HAL_Driver/Inc",
             "-c",
-            "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_gpio.c"
+            "D:/Code/aa/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_gpio.c"
         ]
     },
     {
-        "directory": "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project",
-        "file": "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_gpio_ex.c",
+        "directory": "D:/Code/aa/stm32f1project",
+        "file": "D:/Code/aa/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_gpio_ex.c",
         "arguments": [
             "D:/Downloads/App/arm-gnu-toolchain/bin/arm-none-eabi-gcc.exe",
             "-mcpu=cortex-m3",
@@ -583,19 +583,19 @@
             "-DUSE_HAL_DRIVER",
             "-DSTM32F103xB",
             "-D__STDC_LIMIT_MACROS",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/User",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/CMSIS/Include",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/CMSIS/Device/ST/STM32F1xx/Include",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/STM32F1xx_HAL_Driver/Inc",
+            "-ID:/Code/aa/stm32f1project",
+            "-ID:/Code/aa/stm32f1project/User",
+            "-ID:/Code/aa/stm32f1project/Drives",
+            "-ID:/Code/aa/stm32f1project/Drives/CMSIS/Include",
+            "-ID:/Code/aa/stm32f1project/Drives/CMSIS/Device/ST/STM32F1xx/Include",
+            "-ID:/Code/aa/stm32f1project/Drives/STM32F1xx_HAL_Driver/Inc",
             "-c",
-            "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_gpio_ex.c"
+            "D:/Code/aa/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_gpio_ex.c"
         ]
     },
     {
-        "directory": "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project",
-        "file": "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_hcd.c",
+        "directory": "D:/Code/aa/stm32f1project",
+        "file": "D:/Code/aa/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_hcd.c",
         "arguments": [
             "D:/Downloads/App/arm-gnu-toolchain/bin/arm-none-eabi-gcc.exe",
             "-mcpu=cortex-m3",
@@ -605,19 +605,19 @@
             "-DUSE_HAL_DRIVER",
             "-DSTM32F103xB",
             "-D__STDC_LIMIT_MACROS",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/User",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/CMSIS/Include",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/CMSIS/Device/ST/STM32F1xx/Include",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/STM32F1xx_HAL_Driver/Inc",
+            "-ID:/Code/aa/stm32f1project",
+            "-ID:/Code/aa/stm32f1project/User",
+            "-ID:/Code/aa/stm32f1project/Drives",
+            "-ID:/Code/aa/stm32f1project/Drives/CMSIS/Include",
+            "-ID:/Code/aa/stm32f1project/Drives/CMSIS/Device/ST/STM32F1xx/Include",
+            "-ID:/Code/aa/stm32f1project/Drives/STM32F1xx_HAL_Driver/Inc",
             "-c",
-            "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_hcd.c"
+            "D:/Code/aa/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_hcd.c"
         ]
     },
     {
-        "directory": "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project",
-        "file": "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_i2c.c",
+        "directory": "D:/Code/aa/stm32f1project",
+        "file": "D:/Code/aa/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_i2c.c",
         "arguments": [
             "D:/Downloads/App/arm-gnu-toolchain/bin/arm-none-eabi-gcc.exe",
             "-mcpu=cortex-m3",
@@ -627,19 +627,19 @@
             "-DUSE_HAL_DRIVER",
             "-DSTM32F103xB",
             "-D__STDC_LIMIT_MACROS",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/User",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/CMSIS/Include",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/CMSIS/Device/ST/STM32F1xx/Include",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/STM32F1xx_HAL_Driver/Inc",
+            "-ID:/Code/aa/stm32f1project",
+            "-ID:/Code/aa/stm32f1project/User",
+            "-ID:/Code/aa/stm32f1project/Drives",
+            "-ID:/Code/aa/stm32f1project/Drives/CMSIS/Include",
+            "-ID:/Code/aa/stm32f1project/Drives/CMSIS/Device/ST/STM32F1xx/Include",
+            "-ID:/Code/aa/stm32f1project/Drives/STM32F1xx_HAL_Driver/Inc",
             "-c",
-            "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_i2c.c"
+            "D:/Code/aa/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_i2c.c"
         ]
     },
     {
-        "directory": "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project",
-        "file": "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_i2s.c",
+        "directory": "D:/Code/aa/stm32f1project",
+        "file": "D:/Code/aa/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_i2s.c",
         "arguments": [
             "D:/Downloads/App/arm-gnu-toolchain/bin/arm-none-eabi-gcc.exe",
             "-mcpu=cortex-m3",
@@ -649,19 +649,19 @@
             "-DUSE_HAL_DRIVER",
             "-DSTM32F103xB",
             "-D__STDC_LIMIT_MACROS",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/User",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/CMSIS/Include",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/CMSIS/Device/ST/STM32F1xx/Include",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/STM32F1xx_HAL_Driver/Inc",
+            "-ID:/Code/aa/stm32f1project",
+            "-ID:/Code/aa/stm32f1project/User",
+            "-ID:/Code/aa/stm32f1project/Drives",
+            "-ID:/Code/aa/stm32f1project/Drives/CMSIS/Include",
+            "-ID:/Code/aa/stm32f1project/Drives/CMSIS/Device/ST/STM32F1xx/Include",
+            "-ID:/Code/aa/stm32f1project/Drives/STM32F1xx_HAL_Driver/Inc",
             "-c",
-            "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_i2s.c"
+            "D:/Code/aa/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_i2s.c"
         ]
     },
     {
-        "directory": "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project",
-        "file": "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_irda.c",
+        "directory": "D:/Code/aa/stm32f1project",
+        "file": "D:/Code/aa/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_irda.c",
         "arguments": [
             "D:/Downloads/App/arm-gnu-toolchain/bin/arm-none-eabi-gcc.exe",
             "-mcpu=cortex-m3",
@@ -671,19 +671,19 @@
             "-DUSE_HAL_DRIVER",
             "-DSTM32F103xB",
             "-D__STDC_LIMIT_MACROS",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/User",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/CMSIS/Include",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/CMSIS/Device/ST/STM32F1xx/Include",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/STM32F1xx_HAL_Driver/Inc",
+            "-ID:/Code/aa/stm32f1project",
+            "-ID:/Code/aa/stm32f1project/User",
+            "-ID:/Code/aa/stm32f1project/Drives",
+            "-ID:/Code/aa/stm32f1project/Drives/CMSIS/Include",
+            "-ID:/Code/aa/stm32f1project/Drives/CMSIS/Device/ST/STM32F1xx/Include",
+            "-ID:/Code/aa/stm32f1project/Drives/STM32F1xx_HAL_Driver/Inc",
             "-c",
-            "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_irda.c"
+            "D:/Code/aa/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_irda.c"
         ]
     },
     {
-        "directory": "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project",
-        "file": "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_iwdg.c",
+        "directory": "D:/Code/aa/stm32f1project",
+        "file": "D:/Code/aa/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_iwdg.c",
         "arguments": [
             "D:/Downloads/App/arm-gnu-toolchain/bin/arm-none-eabi-gcc.exe",
             "-mcpu=cortex-m3",
@@ -693,19 +693,19 @@
             "-DUSE_HAL_DRIVER",
             "-DSTM32F103xB",
             "-D__STDC_LIMIT_MACROS",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/User",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/CMSIS/Include",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/CMSIS/Device/ST/STM32F1xx/Include",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/STM32F1xx_HAL_Driver/Inc",
+            "-ID:/Code/aa/stm32f1project",
+            "-ID:/Code/aa/stm32f1project/User",
+            "-ID:/Code/aa/stm32f1project/Drives",
+            "-ID:/Code/aa/stm32f1project/Drives/CMSIS/Include",
+            "-ID:/Code/aa/stm32f1project/Drives/CMSIS/Device/ST/STM32F1xx/Include",
+            "-ID:/Code/aa/stm32f1project/Drives/STM32F1xx_HAL_Driver/Inc",
             "-c",
-            "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_iwdg.c"
+            "D:/Code/aa/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_iwdg.c"
         ]
     },
     {
-        "directory": "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project",
-        "file": "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_mmc.c",
+        "directory": "D:/Code/aa/stm32f1project",
+        "file": "D:/Code/aa/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_mmc.c",
         "arguments": [
             "D:/Downloads/App/arm-gnu-toolchain/bin/arm-none-eabi-gcc.exe",
             "-mcpu=cortex-m3",
@@ -715,19 +715,19 @@
             "-DUSE_HAL_DRIVER",
             "-DSTM32F103xB",
             "-D__STDC_LIMIT_MACROS",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/User",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/CMSIS/Include",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/CMSIS/Device/ST/STM32F1xx/Include",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/STM32F1xx_HAL_Driver/Inc",
+            "-ID:/Code/aa/stm32f1project",
+            "-ID:/Code/aa/stm32f1project/User",
+            "-ID:/Code/aa/stm32f1project/Drives",
+            "-ID:/Code/aa/stm32f1project/Drives/CMSIS/Include",
+            "-ID:/Code/aa/stm32f1project/Drives/CMSIS/Device/ST/STM32F1xx/Include",
+            "-ID:/Code/aa/stm32f1project/Drives/STM32F1xx_HAL_Driver/Inc",
             "-c",
-            "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_mmc.c"
+            "D:/Code/aa/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_mmc.c"
         ]
     },
     {
-        "directory": "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project",
-        "file": "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_nand.c",
+        "directory": "D:/Code/aa/stm32f1project",
+        "file": "D:/Code/aa/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_nand.c",
         "arguments": [
             "D:/Downloads/App/arm-gnu-toolchain/bin/arm-none-eabi-gcc.exe",
             "-mcpu=cortex-m3",
@@ -737,19 +737,19 @@
             "-DUSE_HAL_DRIVER",
             "-DSTM32F103xB",
             "-D__STDC_LIMIT_MACROS",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/User",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/CMSIS/Include",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/CMSIS/Device/ST/STM32F1xx/Include",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/STM32F1xx_HAL_Driver/Inc",
+            "-ID:/Code/aa/stm32f1project",
+            "-ID:/Code/aa/stm32f1project/User",
+            "-ID:/Code/aa/stm32f1project/Drives",
+            "-ID:/Code/aa/stm32f1project/Drives/CMSIS/Include",
+            "-ID:/Code/aa/stm32f1project/Drives/CMSIS/Device/ST/STM32F1xx/Include",
+            "-ID:/Code/aa/stm32f1project/Drives/STM32F1xx_HAL_Driver/Inc",
             "-c",
-            "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_nand.c"
+            "D:/Code/aa/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_nand.c"
         ]
     },
     {
-        "directory": "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project",
-        "file": "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_nor.c",
+        "directory": "D:/Code/aa/stm32f1project",
+        "file": "D:/Code/aa/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_nor.c",
         "arguments": [
             "D:/Downloads/App/arm-gnu-toolchain/bin/arm-none-eabi-gcc.exe",
             "-mcpu=cortex-m3",
@@ -759,19 +759,19 @@
             "-DUSE_HAL_DRIVER",
             "-DSTM32F103xB",
             "-D__STDC_LIMIT_MACROS",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/User",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/CMSIS/Include",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/CMSIS/Device/ST/STM32F1xx/Include",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/STM32F1xx_HAL_Driver/Inc",
+            "-ID:/Code/aa/stm32f1project",
+            "-ID:/Code/aa/stm32f1project/User",
+            "-ID:/Code/aa/stm32f1project/Drives",
+            "-ID:/Code/aa/stm32f1project/Drives/CMSIS/Include",
+            "-ID:/Code/aa/stm32f1project/Drives/CMSIS/Device/ST/STM32F1xx/Include",
+            "-ID:/Code/aa/stm32f1project/Drives/STM32F1xx_HAL_Driver/Inc",
             "-c",
-            "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_nor.c"
+            "D:/Code/aa/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_nor.c"
         ]
     },
     {
-        "directory": "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project",
-        "file": "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_pccard.c",
+        "directory": "D:/Code/aa/stm32f1project",
+        "file": "D:/Code/aa/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_pccard.c",
         "arguments": [
             "D:/Downloads/App/arm-gnu-toolchain/bin/arm-none-eabi-gcc.exe",
             "-mcpu=cortex-m3",
@@ -781,19 +781,19 @@
             "-DUSE_HAL_DRIVER",
             "-DSTM32F103xB",
             "-D__STDC_LIMIT_MACROS",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/User",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/CMSIS/Include",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/CMSIS/Device/ST/STM32F1xx/Include",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/STM32F1xx_HAL_Driver/Inc",
+            "-ID:/Code/aa/stm32f1project",
+            "-ID:/Code/aa/stm32f1project/User",
+            "-ID:/Code/aa/stm32f1project/Drives",
+            "-ID:/Code/aa/stm32f1project/Drives/CMSIS/Include",
+            "-ID:/Code/aa/stm32f1project/Drives/CMSIS/Device/ST/STM32F1xx/Include",
+            "-ID:/Code/aa/stm32f1project/Drives/STM32F1xx_HAL_Driver/Inc",
             "-c",
-            "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_pccard.c"
+            "D:/Code/aa/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_pccard.c"
         ]
     },
     {
-        "directory": "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project",
-        "file": "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_pcd.c",
+        "directory": "D:/Code/aa/stm32f1project",
+        "file": "D:/Code/aa/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_pcd.c",
         "arguments": [
             "D:/Downloads/App/arm-gnu-toolchain/bin/arm-none-eabi-gcc.exe",
             "-mcpu=cortex-m3",
@@ -803,19 +803,19 @@
             "-DUSE_HAL_DRIVER",
             "-DSTM32F103xB",
             "-D__STDC_LIMIT_MACROS",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/User",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/CMSIS/Include",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/CMSIS/Device/ST/STM32F1xx/Include",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/STM32F1xx_HAL_Driver/Inc",
+            "-ID:/Code/aa/stm32f1project",
+            "-ID:/Code/aa/stm32f1project/User",
+            "-ID:/Code/aa/stm32f1project/Drives",
+            "-ID:/Code/aa/stm32f1project/Drives/CMSIS/Include",
+            "-ID:/Code/aa/stm32f1project/Drives/CMSIS/Device/ST/STM32F1xx/Include",
+            "-ID:/Code/aa/stm32f1project/Drives/STM32F1xx_HAL_Driver/Inc",
             "-c",
-            "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_pcd.c"
+            "D:/Code/aa/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_pcd.c"
         ]
     },
     {
-        "directory": "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project",
-        "file": "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_pcd_ex.c",
+        "directory": "D:/Code/aa/stm32f1project",
+        "file": "D:/Code/aa/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_pcd_ex.c",
         "arguments": [
             "D:/Downloads/App/arm-gnu-toolchain/bin/arm-none-eabi-gcc.exe",
             "-mcpu=cortex-m3",
@@ -825,19 +825,19 @@
             "-DUSE_HAL_DRIVER",
             "-DSTM32F103xB",
             "-D__STDC_LIMIT_MACROS",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/User",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/CMSIS/Include",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/CMSIS/Device/ST/STM32F1xx/Include",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/STM32F1xx_HAL_Driver/Inc",
+            "-ID:/Code/aa/stm32f1project",
+            "-ID:/Code/aa/stm32f1project/User",
+            "-ID:/Code/aa/stm32f1project/Drives",
+            "-ID:/Code/aa/stm32f1project/Drives/CMSIS/Include",
+            "-ID:/Code/aa/stm32f1project/Drives/CMSIS/Device/ST/STM32F1xx/Include",
+            "-ID:/Code/aa/stm32f1project/Drives/STM32F1xx_HAL_Driver/Inc",
             "-c",
-            "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_pcd_ex.c"
+            "D:/Code/aa/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_pcd_ex.c"
         ]
     },
     {
-        "directory": "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project",
-        "file": "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_pwr.c",
+        "directory": "D:/Code/aa/stm32f1project",
+        "file": "D:/Code/aa/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_pwr.c",
         "arguments": [
             "D:/Downloads/App/arm-gnu-toolchain/bin/arm-none-eabi-gcc.exe",
             "-mcpu=cortex-m3",
@@ -847,19 +847,19 @@
             "-DUSE_HAL_DRIVER",
             "-DSTM32F103xB",
             "-D__STDC_LIMIT_MACROS",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/User",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/CMSIS/Include",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/CMSIS/Device/ST/STM32F1xx/Include",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/STM32F1xx_HAL_Driver/Inc",
+            "-ID:/Code/aa/stm32f1project",
+            "-ID:/Code/aa/stm32f1project/User",
+            "-ID:/Code/aa/stm32f1project/Drives",
+            "-ID:/Code/aa/stm32f1project/Drives/CMSIS/Include",
+            "-ID:/Code/aa/stm32f1project/Drives/CMSIS/Device/ST/STM32F1xx/Include",
+            "-ID:/Code/aa/stm32f1project/Drives/STM32F1xx_HAL_Driver/Inc",
             "-c",
-            "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_pwr.c"
+            "D:/Code/aa/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_pwr.c"
         ]
     },
     {
-        "directory": "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project",
-        "file": "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc.c",
+        "directory": "D:/Code/aa/stm32f1project",
+        "file": "D:/Code/aa/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc.c",
         "arguments": [
             "D:/Downloads/App/arm-gnu-toolchain/bin/arm-none-eabi-gcc.exe",
             "-mcpu=cortex-m3",
@@ -869,19 +869,19 @@
             "-DUSE_HAL_DRIVER",
             "-DSTM32F103xB",
             "-D__STDC_LIMIT_MACROS",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/User",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/CMSIS/Include",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/CMSIS/Device/ST/STM32F1xx/Include",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/STM32F1xx_HAL_Driver/Inc",
+            "-ID:/Code/aa/stm32f1project",
+            "-ID:/Code/aa/stm32f1project/User",
+            "-ID:/Code/aa/stm32f1project/Drives",
+            "-ID:/Code/aa/stm32f1project/Drives/CMSIS/Include",
+            "-ID:/Code/aa/stm32f1project/Drives/CMSIS/Device/ST/STM32F1xx/Include",
+            "-ID:/Code/aa/stm32f1project/Drives/STM32F1xx_HAL_Driver/Inc",
             "-c",
-            "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc.c"
+            "D:/Code/aa/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc.c"
         ]
     },
     {
-        "directory": "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project",
-        "file": "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc_ex.c",
+        "directory": "D:/Code/aa/stm32f1project",
+        "file": "D:/Code/aa/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc_ex.c",
         "arguments": [
             "D:/Downloads/App/arm-gnu-toolchain/bin/arm-none-eabi-gcc.exe",
             "-mcpu=cortex-m3",
@@ -891,19 +891,19 @@
             "-DUSE_HAL_DRIVER",
             "-DSTM32F103xB",
             "-D__STDC_LIMIT_MACROS",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/User",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/CMSIS/Include",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/CMSIS/Device/ST/STM32F1xx/Include",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/STM32F1xx_HAL_Driver/Inc",
+            "-ID:/Code/aa/stm32f1project",
+            "-ID:/Code/aa/stm32f1project/User",
+            "-ID:/Code/aa/stm32f1project/Drives",
+            "-ID:/Code/aa/stm32f1project/Drives/CMSIS/Include",
+            "-ID:/Code/aa/stm32f1project/Drives/CMSIS/Device/ST/STM32F1xx/Include",
+            "-ID:/Code/aa/stm32f1project/Drives/STM32F1xx_HAL_Driver/Inc",
             "-c",
-            "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc_ex.c"
+            "D:/Code/aa/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc_ex.c"
         ]
     },
     {
-        "directory": "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project",
-        "file": "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rtc.c",
+        "directory": "D:/Code/aa/stm32f1project",
+        "file": "D:/Code/aa/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rtc.c",
         "arguments": [
             "D:/Downloads/App/arm-gnu-toolchain/bin/arm-none-eabi-gcc.exe",
             "-mcpu=cortex-m3",
@@ -913,19 +913,19 @@
             "-DUSE_HAL_DRIVER",
             "-DSTM32F103xB",
             "-D__STDC_LIMIT_MACROS",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/User",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/CMSIS/Include",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/CMSIS/Device/ST/STM32F1xx/Include",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/STM32F1xx_HAL_Driver/Inc",
+            "-ID:/Code/aa/stm32f1project",
+            "-ID:/Code/aa/stm32f1project/User",
+            "-ID:/Code/aa/stm32f1project/Drives",
+            "-ID:/Code/aa/stm32f1project/Drives/CMSIS/Include",
+            "-ID:/Code/aa/stm32f1project/Drives/CMSIS/Device/ST/STM32F1xx/Include",
+            "-ID:/Code/aa/stm32f1project/Drives/STM32F1xx_HAL_Driver/Inc",
             "-c",
-            "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rtc.c"
+            "D:/Code/aa/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rtc.c"
         ]
     },
     {
-        "directory": "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project",
-        "file": "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rtc_ex.c",
+        "directory": "D:/Code/aa/stm32f1project",
+        "file": "D:/Code/aa/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rtc_ex.c",
         "arguments": [
             "D:/Downloads/App/arm-gnu-toolchain/bin/arm-none-eabi-gcc.exe",
             "-mcpu=cortex-m3",
@@ -935,19 +935,19 @@
             "-DUSE_HAL_DRIVER",
             "-DSTM32F103xB",
             "-D__STDC_LIMIT_MACROS",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/User",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/CMSIS/Include",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/CMSIS/Device/ST/STM32F1xx/Include",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/STM32F1xx_HAL_Driver/Inc",
+            "-ID:/Code/aa/stm32f1project",
+            "-ID:/Code/aa/stm32f1project/User",
+            "-ID:/Code/aa/stm32f1project/Drives",
+            "-ID:/Code/aa/stm32f1project/Drives/CMSIS/Include",
+            "-ID:/Code/aa/stm32f1project/Drives/CMSIS/Device/ST/STM32F1xx/Include",
+            "-ID:/Code/aa/stm32f1project/Drives/STM32F1xx_HAL_Driver/Inc",
             "-c",
-            "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rtc_ex.c"
+            "D:/Code/aa/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rtc_ex.c"
         ]
     },
     {
-        "directory": "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project",
-        "file": "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_sd.c",
+        "directory": "D:/Code/aa/stm32f1project",
+        "file": "D:/Code/aa/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_sd.c",
         "arguments": [
             "D:/Downloads/App/arm-gnu-toolchain/bin/arm-none-eabi-gcc.exe",
             "-mcpu=cortex-m3",
@@ -957,19 +957,19 @@
             "-DUSE_HAL_DRIVER",
             "-DSTM32F103xB",
             "-D__STDC_LIMIT_MACROS",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/User",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/CMSIS/Include",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/CMSIS/Device/ST/STM32F1xx/Include",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/STM32F1xx_HAL_Driver/Inc",
+            "-ID:/Code/aa/stm32f1project",
+            "-ID:/Code/aa/stm32f1project/User",
+            "-ID:/Code/aa/stm32f1project/Drives",
+            "-ID:/Code/aa/stm32f1project/Drives/CMSIS/Include",
+            "-ID:/Code/aa/stm32f1project/Drives/CMSIS/Device/ST/STM32F1xx/Include",
+            "-ID:/Code/aa/stm32f1project/Drives/STM32F1xx_HAL_Driver/Inc",
             "-c",
-            "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_sd.c"
+            "D:/Code/aa/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_sd.c"
         ]
     },
     {
-        "directory": "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project",
-        "file": "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_smartcard.c",
+        "directory": "D:/Code/aa/stm32f1project",
+        "file": "D:/Code/aa/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_smartcard.c",
         "arguments": [
             "D:/Downloads/App/arm-gnu-toolchain/bin/arm-none-eabi-gcc.exe",
             "-mcpu=cortex-m3",
@@ -979,19 +979,19 @@
             "-DUSE_HAL_DRIVER",
             "-DSTM32F103xB",
             "-D__STDC_LIMIT_MACROS",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/User",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/CMSIS/Include",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/CMSIS/Device/ST/STM32F1xx/Include",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/STM32F1xx_HAL_Driver/Inc",
+            "-ID:/Code/aa/stm32f1project",
+            "-ID:/Code/aa/stm32f1project/User",
+            "-ID:/Code/aa/stm32f1project/Drives",
+            "-ID:/Code/aa/stm32f1project/Drives/CMSIS/Include",
+            "-ID:/Code/aa/stm32f1project/Drives/CMSIS/Device/ST/STM32F1xx/Include",
+            "-ID:/Code/aa/stm32f1project/Drives/STM32F1xx_HAL_Driver/Inc",
             "-c",
-            "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_smartcard.c"
+            "D:/Code/aa/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_smartcard.c"
         ]
     },
     {
-        "directory": "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project",
-        "file": "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_spi.c",
+        "directory": "D:/Code/aa/stm32f1project",
+        "file": "D:/Code/aa/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_spi.c",
         "arguments": [
             "D:/Downloads/App/arm-gnu-toolchain/bin/arm-none-eabi-gcc.exe",
             "-mcpu=cortex-m3",
@@ -1001,19 +1001,19 @@
             "-DUSE_HAL_DRIVER",
             "-DSTM32F103xB",
             "-D__STDC_LIMIT_MACROS",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/User",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/CMSIS/Include",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/CMSIS/Device/ST/STM32F1xx/Include",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/STM32F1xx_HAL_Driver/Inc",
+            "-ID:/Code/aa/stm32f1project",
+            "-ID:/Code/aa/stm32f1project/User",
+            "-ID:/Code/aa/stm32f1project/Drives",
+            "-ID:/Code/aa/stm32f1project/Drives/CMSIS/Include",
+            "-ID:/Code/aa/stm32f1project/Drives/CMSIS/Device/ST/STM32F1xx/Include",
+            "-ID:/Code/aa/stm32f1project/Drives/STM32F1xx_HAL_Driver/Inc",
             "-c",
-            "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_spi.c"
+            "D:/Code/aa/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_spi.c"
         ]
     },
     {
-        "directory": "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project",
-        "file": "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_sram.c",
+        "directory": "D:/Code/aa/stm32f1project",
+        "file": "D:/Code/aa/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_sram.c",
         "arguments": [
             "D:/Downloads/App/arm-gnu-toolchain/bin/arm-none-eabi-gcc.exe",
             "-mcpu=cortex-m3",
@@ -1023,19 +1023,19 @@
             "-DUSE_HAL_DRIVER",
             "-DSTM32F103xB",
             "-D__STDC_LIMIT_MACROS",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/User",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/CMSIS/Include",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/CMSIS/Device/ST/STM32F1xx/Include",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/STM32F1xx_HAL_Driver/Inc",
+            "-ID:/Code/aa/stm32f1project",
+            "-ID:/Code/aa/stm32f1project/User",
+            "-ID:/Code/aa/stm32f1project/Drives",
+            "-ID:/Code/aa/stm32f1project/Drives/CMSIS/Include",
+            "-ID:/Code/aa/stm32f1project/Drives/CMSIS/Device/ST/STM32F1xx/Include",
+            "-ID:/Code/aa/stm32f1project/Drives/STM32F1xx_HAL_Driver/Inc",
             "-c",
-            "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_sram.c"
+            "D:/Code/aa/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_sram.c"
         ]
     },
     {
-        "directory": "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project",
-        "file": "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_tim.c",
+        "directory": "D:/Code/aa/stm32f1project",
+        "file": "D:/Code/aa/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_tim.c",
         "arguments": [
             "D:/Downloads/App/arm-gnu-toolchain/bin/arm-none-eabi-gcc.exe",
             "-mcpu=cortex-m3",
@@ -1045,19 +1045,19 @@
             "-DUSE_HAL_DRIVER",
             "-DSTM32F103xB",
             "-D__STDC_LIMIT_MACROS",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/User",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/CMSIS/Include",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/CMSIS/Device/ST/STM32F1xx/Include",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/STM32F1xx_HAL_Driver/Inc",
+            "-ID:/Code/aa/stm32f1project",
+            "-ID:/Code/aa/stm32f1project/User",
+            "-ID:/Code/aa/stm32f1project/Drives",
+            "-ID:/Code/aa/stm32f1project/Drives/CMSIS/Include",
+            "-ID:/Code/aa/stm32f1project/Drives/CMSIS/Device/ST/STM32F1xx/Include",
+            "-ID:/Code/aa/stm32f1project/Drives/STM32F1xx_HAL_Driver/Inc",
             "-c",
-            "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_tim.c"
+            "D:/Code/aa/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_tim.c"
         ]
     },
     {
-        "directory": "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project",
-        "file": "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_tim_ex.c",
+        "directory": "D:/Code/aa/stm32f1project",
+        "file": "D:/Code/aa/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_tim_ex.c",
         "arguments": [
             "D:/Downloads/App/arm-gnu-toolchain/bin/arm-none-eabi-gcc.exe",
             "-mcpu=cortex-m3",
@@ -1067,19 +1067,19 @@
             "-DUSE_HAL_DRIVER",
             "-DSTM32F103xB",
             "-D__STDC_LIMIT_MACROS",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/User",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/CMSIS/Include",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/CMSIS/Device/ST/STM32F1xx/Include",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/STM32F1xx_HAL_Driver/Inc",
+            "-ID:/Code/aa/stm32f1project",
+            "-ID:/Code/aa/stm32f1project/User",
+            "-ID:/Code/aa/stm32f1project/Drives",
+            "-ID:/Code/aa/stm32f1project/Drives/CMSIS/Include",
+            "-ID:/Code/aa/stm32f1project/Drives/CMSIS/Device/ST/STM32F1xx/Include",
+            "-ID:/Code/aa/stm32f1project/Drives/STM32F1xx_HAL_Driver/Inc",
             "-c",
-            "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_tim_ex.c"
+            "D:/Code/aa/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_tim_ex.c"
         ]
     },
     {
-        "directory": "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project",
-        "file": "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_uart.c",
+        "directory": "D:/Code/aa/stm32f1project",
+        "file": "D:/Code/aa/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_uart.c",
         "arguments": [
             "D:/Downloads/App/arm-gnu-toolchain/bin/arm-none-eabi-gcc.exe",
             "-mcpu=cortex-m3",
@@ -1089,19 +1089,19 @@
             "-DUSE_HAL_DRIVER",
             "-DSTM32F103xB",
             "-D__STDC_LIMIT_MACROS",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/User",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/CMSIS/Include",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/CMSIS/Device/ST/STM32F1xx/Include",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/STM32F1xx_HAL_Driver/Inc",
+            "-ID:/Code/aa/stm32f1project",
+            "-ID:/Code/aa/stm32f1project/User",
+            "-ID:/Code/aa/stm32f1project/Drives",
+            "-ID:/Code/aa/stm32f1project/Drives/CMSIS/Include",
+            "-ID:/Code/aa/stm32f1project/Drives/CMSIS/Device/ST/STM32F1xx/Include",
+            "-ID:/Code/aa/stm32f1project/Drives/STM32F1xx_HAL_Driver/Inc",
             "-c",
-            "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_uart.c"
+            "D:/Code/aa/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_uart.c"
         ]
     },
     {
-        "directory": "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project",
-        "file": "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_usart.c",
+        "directory": "D:/Code/aa/stm32f1project",
+        "file": "D:/Code/aa/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_usart.c",
         "arguments": [
             "D:/Downloads/App/arm-gnu-toolchain/bin/arm-none-eabi-gcc.exe",
             "-mcpu=cortex-m3",
@@ -1111,19 +1111,19 @@
             "-DUSE_HAL_DRIVER",
             "-DSTM32F103xB",
             "-D__STDC_LIMIT_MACROS",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/User",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/CMSIS/Include",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/CMSIS/Device/ST/STM32F1xx/Include",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/STM32F1xx_HAL_Driver/Inc",
+            "-ID:/Code/aa/stm32f1project",
+            "-ID:/Code/aa/stm32f1project/User",
+            "-ID:/Code/aa/stm32f1project/Drives",
+            "-ID:/Code/aa/stm32f1project/Drives/CMSIS/Include",
+            "-ID:/Code/aa/stm32f1project/Drives/CMSIS/Device/ST/STM32F1xx/Include",
+            "-ID:/Code/aa/stm32f1project/Drives/STM32F1xx_HAL_Driver/Inc",
             "-c",
-            "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_usart.c"
+            "D:/Code/aa/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_usart.c"
         ]
     },
     {
-        "directory": "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project",
-        "file": "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_wwdg.c",
+        "directory": "D:/Code/aa/stm32f1project",
+        "file": "D:/Code/aa/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_wwdg.c",
         "arguments": [
             "D:/Downloads/App/arm-gnu-toolchain/bin/arm-none-eabi-gcc.exe",
             "-mcpu=cortex-m3",
@@ -1133,19 +1133,19 @@
             "-DUSE_HAL_DRIVER",
             "-DSTM32F103xB",
             "-D__STDC_LIMIT_MACROS",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/User",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/CMSIS/Include",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/CMSIS/Device/ST/STM32F1xx/Include",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/STM32F1xx_HAL_Driver/Inc",
+            "-ID:/Code/aa/stm32f1project",
+            "-ID:/Code/aa/stm32f1project/User",
+            "-ID:/Code/aa/stm32f1project/Drives",
+            "-ID:/Code/aa/stm32f1project/Drives/CMSIS/Include",
+            "-ID:/Code/aa/stm32f1project/Drives/CMSIS/Device/ST/STM32F1xx/Include",
+            "-ID:/Code/aa/stm32f1project/Drives/STM32F1xx_HAL_Driver/Inc",
             "-c",
-            "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_wwdg.c"
+            "D:/Code/aa/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_wwdg.c"
         ]
     },
     {
-        "directory": "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project",
-        "file": "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_ll_adc.c",
+        "directory": "D:/Code/aa/stm32f1project",
+        "file": "D:/Code/aa/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_ll_adc.c",
         "arguments": [
             "D:/Downloads/App/arm-gnu-toolchain/bin/arm-none-eabi-gcc.exe",
             "-mcpu=cortex-m3",
@@ -1155,19 +1155,19 @@
             "-DUSE_HAL_DRIVER",
             "-DSTM32F103xB",
             "-D__STDC_LIMIT_MACROS",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/User",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/CMSIS/Include",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/CMSIS/Device/ST/STM32F1xx/Include",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/STM32F1xx_HAL_Driver/Inc",
+            "-ID:/Code/aa/stm32f1project",
+            "-ID:/Code/aa/stm32f1project/User",
+            "-ID:/Code/aa/stm32f1project/Drives",
+            "-ID:/Code/aa/stm32f1project/Drives/CMSIS/Include",
+            "-ID:/Code/aa/stm32f1project/Drives/CMSIS/Device/ST/STM32F1xx/Include",
+            "-ID:/Code/aa/stm32f1project/Drives/STM32F1xx_HAL_Driver/Inc",
             "-c",
-            "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_ll_adc.c"
+            "D:/Code/aa/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_ll_adc.c"
         ]
     },
     {
-        "directory": "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project",
-        "file": "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_ll_crc.c",
+        "directory": "D:/Code/aa/stm32f1project",
+        "file": "D:/Code/aa/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_ll_crc.c",
         "arguments": [
             "D:/Downloads/App/arm-gnu-toolchain/bin/arm-none-eabi-gcc.exe",
             "-mcpu=cortex-m3",
@@ -1177,19 +1177,19 @@
             "-DUSE_HAL_DRIVER",
             "-DSTM32F103xB",
             "-D__STDC_LIMIT_MACROS",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/User",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/CMSIS/Include",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/CMSIS/Device/ST/STM32F1xx/Include",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/STM32F1xx_HAL_Driver/Inc",
+            "-ID:/Code/aa/stm32f1project",
+            "-ID:/Code/aa/stm32f1project/User",
+            "-ID:/Code/aa/stm32f1project/Drives",
+            "-ID:/Code/aa/stm32f1project/Drives/CMSIS/Include",
+            "-ID:/Code/aa/stm32f1project/Drives/CMSIS/Device/ST/STM32F1xx/Include",
+            "-ID:/Code/aa/stm32f1project/Drives/STM32F1xx_HAL_Driver/Inc",
             "-c",
-            "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_ll_crc.c"
+            "D:/Code/aa/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_ll_crc.c"
         ]
     },
     {
-        "directory": "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project",
-        "file": "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_ll_dac.c",
+        "directory": "D:/Code/aa/stm32f1project",
+        "file": "D:/Code/aa/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_ll_dac.c",
         "arguments": [
             "D:/Downloads/App/arm-gnu-toolchain/bin/arm-none-eabi-gcc.exe",
             "-mcpu=cortex-m3",
@@ -1199,19 +1199,19 @@
             "-DUSE_HAL_DRIVER",
             "-DSTM32F103xB",
             "-D__STDC_LIMIT_MACROS",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/User",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/CMSIS/Include",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/CMSIS/Device/ST/STM32F1xx/Include",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/STM32F1xx_HAL_Driver/Inc",
+            "-ID:/Code/aa/stm32f1project",
+            "-ID:/Code/aa/stm32f1project/User",
+            "-ID:/Code/aa/stm32f1project/Drives",
+            "-ID:/Code/aa/stm32f1project/Drives/CMSIS/Include",
+            "-ID:/Code/aa/stm32f1project/Drives/CMSIS/Device/ST/STM32F1xx/Include",
+            "-ID:/Code/aa/stm32f1project/Drives/STM32F1xx_HAL_Driver/Inc",
             "-c",
-            "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_ll_dac.c"
+            "D:/Code/aa/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_ll_dac.c"
         ]
     },
     {
-        "directory": "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project",
-        "file": "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_ll_dma.c",
+        "directory": "D:/Code/aa/stm32f1project",
+        "file": "D:/Code/aa/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_ll_dma.c",
         "arguments": [
             "D:/Downloads/App/arm-gnu-toolchain/bin/arm-none-eabi-gcc.exe",
             "-mcpu=cortex-m3",
@@ -1221,19 +1221,19 @@
             "-DUSE_HAL_DRIVER",
             "-DSTM32F103xB",
             "-D__STDC_LIMIT_MACROS",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/User",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/CMSIS/Include",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/CMSIS/Device/ST/STM32F1xx/Include",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/STM32F1xx_HAL_Driver/Inc",
+            "-ID:/Code/aa/stm32f1project",
+            "-ID:/Code/aa/stm32f1project/User",
+            "-ID:/Code/aa/stm32f1project/Drives",
+            "-ID:/Code/aa/stm32f1project/Drives/CMSIS/Include",
+            "-ID:/Code/aa/stm32f1project/Drives/CMSIS/Device/ST/STM32F1xx/Include",
+            "-ID:/Code/aa/stm32f1project/Drives/STM32F1xx_HAL_Driver/Inc",
             "-c",
-            "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_ll_dma.c"
+            "D:/Code/aa/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_ll_dma.c"
         ]
     },
     {
-        "directory": "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project",
-        "file": "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_ll_exti.c",
+        "directory": "D:/Code/aa/stm32f1project",
+        "file": "D:/Code/aa/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_ll_exti.c",
         "arguments": [
             "D:/Downloads/App/arm-gnu-toolchain/bin/arm-none-eabi-gcc.exe",
             "-mcpu=cortex-m3",
@@ -1243,19 +1243,19 @@
             "-DUSE_HAL_DRIVER",
             "-DSTM32F103xB",
             "-D__STDC_LIMIT_MACROS",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/User",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/CMSIS/Include",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/CMSIS/Device/ST/STM32F1xx/Include",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/STM32F1xx_HAL_Driver/Inc",
+            "-ID:/Code/aa/stm32f1project",
+            "-ID:/Code/aa/stm32f1project/User",
+            "-ID:/Code/aa/stm32f1project/Drives",
+            "-ID:/Code/aa/stm32f1project/Drives/CMSIS/Include",
+            "-ID:/Code/aa/stm32f1project/Drives/CMSIS/Device/ST/STM32F1xx/Include",
+            "-ID:/Code/aa/stm32f1project/Drives/STM32F1xx_HAL_Driver/Inc",
             "-c",
-            "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_ll_exti.c"
+            "D:/Code/aa/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_ll_exti.c"
         ]
     },
     {
-        "directory": "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project",
-        "file": "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_ll_fsmc.c",
+        "directory": "D:/Code/aa/stm32f1project",
+        "file": "D:/Code/aa/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_ll_fsmc.c",
         "arguments": [
             "D:/Downloads/App/arm-gnu-toolchain/bin/arm-none-eabi-gcc.exe",
             "-mcpu=cortex-m3",
@@ -1265,19 +1265,19 @@
             "-DUSE_HAL_DRIVER",
             "-DSTM32F103xB",
             "-D__STDC_LIMIT_MACROS",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/User",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/CMSIS/Include",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/CMSIS/Device/ST/STM32F1xx/Include",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/STM32F1xx_HAL_Driver/Inc",
+            "-ID:/Code/aa/stm32f1project",
+            "-ID:/Code/aa/stm32f1project/User",
+            "-ID:/Code/aa/stm32f1project/Drives",
+            "-ID:/Code/aa/stm32f1project/Drives/CMSIS/Include",
+            "-ID:/Code/aa/stm32f1project/Drives/CMSIS/Device/ST/STM32F1xx/Include",
+            "-ID:/Code/aa/stm32f1project/Drives/STM32F1xx_HAL_Driver/Inc",
             "-c",
-            "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_ll_fsmc.c"
+            "D:/Code/aa/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_ll_fsmc.c"
         ]
     },
     {
-        "directory": "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project",
-        "file": "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_ll_gpio.c",
+        "directory": "D:/Code/aa/stm32f1project",
+        "file": "D:/Code/aa/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_ll_gpio.c",
         "arguments": [
             "D:/Downloads/App/arm-gnu-toolchain/bin/arm-none-eabi-gcc.exe",
             "-mcpu=cortex-m3",
@@ -1287,19 +1287,19 @@
             "-DUSE_HAL_DRIVER",
             "-DSTM32F103xB",
             "-D__STDC_LIMIT_MACROS",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/User",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/CMSIS/Include",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/CMSIS/Device/ST/STM32F1xx/Include",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/STM32F1xx_HAL_Driver/Inc",
+            "-ID:/Code/aa/stm32f1project",
+            "-ID:/Code/aa/stm32f1project/User",
+            "-ID:/Code/aa/stm32f1project/Drives",
+            "-ID:/Code/aa/stm32f1project/Drives/CMSIS/Include",
+            "-ID:/Code/aa/stm32f1project/Drives/CMSIS/Device/ST/STM32F1xx/Include",
+            "-ID:/Code/aa/stm32f1project/Drives/STM32F1xx_HAL_Driver/Inc",
             "-c",
-            "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_ll_gpio.c"
+            "D:/Code/aa/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_ll_gpio.c"
         ]
     },
     {
-        "directory": "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project",
-        "file": "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_ll_i2c.c",
+        "directory": "D:/Code/aa/stm32f1project",
+        "file": "D:/Code/aa/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_ll_i2c.c",
         "arguments": [
             "D:/Downloads/App/arm-gnu-toolchain/bin/arm-none-eabi-gcc.exe",
             "-mcpu=cortex-m3",
@@ -1309,19 +1309,19 @@
             "-DUSE_HAL_DRIVER",
             "-DSTM32F103xB",
             "-D__STDC_LIMIT_MACROS",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/User",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/CMSIS/Include",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/CMSIS/Device/ST/STM32F1xx/Include",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/STM32F1xx_HAL_Driver/Inc",
+            "-ID:/Code/aa/stm32f1project",
+            "-ID:/Code/aa/stm32f1project/User",
+            "-ID:/Code/aa/stm32f1project/Drives",
+            "-ID:/Code/aa/stm32f1project/Drives/CMSIS/Include",
+            "-ID:/Code/aa/stm32f1project/Drives/CMSIS/Device/ST/STM32F1xx/Include",
+            "-ID:/Code/aa/stm32f1project/Drives/STM32F1xx_HAL_Driver/Inc",
             "-c",
-            "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_ll_i2c.c"
+            "D:/Code/aa/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_ll_i2c.c"
         ]
     },
     {
-        "directory": "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project",
-        "file": "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_ll_pwr.c",
+        "directory": "D:/Code/aa/stm32f1project",
+        "file": "D:/Code/aa/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_ll_pwr.c",
         "arguments": [
             "D:/Downloads/App/arm-gnu-toolchain/bin/arm-none-eabi-gcc.exe",
             "-mcpu=cortex-m3",
@@ -1331,19 +1331,19 @@
             "-DUSE_HAL_DRIVER",
             "-DSTM32F103xB",
             "-D__STDC_LIMIT_MACROS",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/User",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/CMSIS/Include",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/CMSIS/Device/ST/STM32F1xx/Include",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/STM32F1xx_HAL_Driver/Inc",
+            "-ID:/Code/aa/stm32f1project",
+            "-ID:/Code/aa/stm32f1project/User",
+            "-ID:/Code/aa/stm32f1project/Drives",
+            "-ID:/Code/aa/stm32f1project/Drives/CMSIS/Include",
+            "-ID:/Code/aa/stm32f1project/Drives/CMSIS/Device/ST/STM32F1xx/Include",
+            "-ID:/Code/aa/stm32f1project/Drives/STM32F1xx_HAL_Driver/Inc",
             "-c",
-            "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_ll_pwr.c"
+            "D:/Code/aa/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_ll_pwr.c"
         ]
     },
     {
-        "directory": "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project",
-        "file": "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_ll_rcc.c",
+        "directory": "D:/Code/aa/stm32f1project",
+        "file": "D:/Code/aa/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_ll_rcc.c",
         "arguments": [
             "D:/Downloads/App/arm-gnu-toolchain/bin/arm-none-eabi-gcc.exe",
             "-mcpu=cortex-m3",
@@ -1353,19 +1353,19 @@
             "-DUSE_HAL_DRIVER",
             "-DSTM32F103xB",
             "-D__STDC_LIMIT_MACROS",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/User",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/CMSIS/Include",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/CMSIS/Device/ST/STM32F1xx/Include",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/STM32F1xx_HAL_Driver/Inc",
+            "-ID:/Code/aa/stm32f1project",
+            "-ID:/Code/aa/stm32f1project/User",
+            "-ID:/Code/aa/stm32f1project/Drives",
+            "-ID:/Code/aa/stm32f1project/Drives/CMSIS/Include",
+            "-ID:/Code/aa/stm32f1project/Drives/CMSIS/Device/ST/STM32F1xx/Include",
+            "-ID:/Code/aa/stm32f1project/Drives/STM32F1xx_HAL_Driver/Inc",
             "-c",
-            "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_ll_rcc.c"
+            "D:/Code/aa/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_ll_rcc.c"
         ]
     },
     {
-        "directory": "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project",
-        "file": "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_ll_rtc.c",
+        "directory": "D:/Code/aa/stm32f1project",
+        "file": "D:/Code/aa/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_ll_rtc.c",
         "arguments": [
             "D:/Downloads/App/arm-gnu-toolchain/bin/arm-none-eabi-gcc.exe",
             "-mcpu=cortex-m3",
@@ -1375,19 +1375,19 @@
             "-DUSE_HAL_DRIVER",
             "-DSTM32F103xB",
             "-D__STDC_LIMIT_MACROS",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/User",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/CMSIS/Include",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/CMSIS/Device/ST/STM32F1xx/Include",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/STM32F1xx_HAL_Driver/Inc",
+            "-ID:/Code/aa/stm32f1project",
+            "-ID:/Code/aa/stm32f1project/User",
+            "-ID:/Code/aa/stm32f1project/Drives",
+            "-ID:/Code/aa/stm32f1project/Drives/CMSIS/Include",
+            "-ID:/Code/aa/stm32f1project/Drives/CMSIS/Device/ST/STM32F1xx/Include",
+            "-ID:/Code/aa/stm32f1project/Drives/STM32F1xx_HAL_Driver/Inc",
             "-c",
-            "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_ll_rtc.c"
+            "D:/Code/aa/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_ll_rtc.c"
         ]
     },
     {
-        "directory": "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project",
-        "file": "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_ll_sdmmc.c",
+        "directory": "D:/Code/aa/stm32f1project",
+        "file": "D:/Code/aa/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_ll_sdmmc.c",
         "arguments": [
             "D:/Downloads/App/arm-gnu-toolchain/bin/arm-none-eabi-gcc.exe",
             "-mcpu=cortex-m3",
@@ -1397,19 +1397,19 @@
             "-DUSE_HAL_DRIVER",
             "-DSTM32F103xB",
             "-D__STDC_LIMIT_MACROS",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/User",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/CMSIS/Include",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/CMSIS/Device/ST/STM32F1xx/Include",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/STM32F1xx_HAL_Driver/Inc",
+            "-ID:/Code/aa/stm32f1project",
+            "-ID:/Code/aa/stm32f1project/User",
+            "-ID:/Code/aa/stm32f1project/Drives",
+            "-ID:/Code/aa/stm32f1project/Drives/CMSIS/Include",
+            "-ID:/Code/aa/stm32f1project/Drives/CMSIS/Device/ST/STM32F1xx/Include",
+            "-ID:/Code/aa/stm32f1project/Drives/STM32F1xx_HAL_Driver/Inc",
             "-c",
-            "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_ll_sdmmc.c"
+            "D:/Code/aa/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_ll_sdmmc.c"
         ]
     },
     {
-        "directory": "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project",
-        "file": "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_ll_spi.c",
+        "directory": "D:/Code/aa/stm32f1project",
+        "file": "D:/Code/aa/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_ll_spi.c",
         "arguments": [
             "D:/Downloads/App/arm-gnu-toolchain/bin/arm-none-eabi-gcc.exe",
             "-mcpu=cortex-m3",
@@ -1419,19 +1419,19 @@
             "-DUSE_HAL_DRIVER",
             "-DSTM32F103xB",
             "-D__STDC_LIMIT_MACROS",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/User",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/CMSIS/Include",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/CMSIS/Device/ST/STM32F1xx/Include",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/STM32F1xx_HAL_Driver/Inc",
+            "-ID:/Code/aa/stm32f1project",
+            "-ID:/Code/aa/stm32f1project/User",
+            "-ID:/Code/aa/stm32f1project/Drives",
+            "-ID:/Code/aa/stm32f1project/Drives/CMSIS/Include",
+            "-ID:/Code/aa/stm32f1project/Drives/CMSIS/Device/ST/STM32F1xx/Include",
+            "-ID:/Code/aa/stm32f1project/Drives/STM32F1xx_HAL_Driver/Inc",
             "-c",
-            "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_ll_spi.c"
+            "D:/Code/aa/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_ll_spi.c"
         ]
     },
     {
-        "directory": "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project",
-        "file": "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_ll_tim.c",
+        "directory": "D:/Code/aa/stm32f1project",
+        "file": "D:/Code/aa/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_ll_tim.c",
         "arguments": [
             "D:/Downloads/App/arm-gnu-toolchain/bin/arm-none-eabi-gcc.exe",
             "-mcpu=cortex-m3",
@@ -1441,19 +1441,19 @@
             "-DUSE_HAL_DRIVER",
             "-DSTM32F103xB",
             "-D__STDC_LIMIT_MACROS",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/User",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/CMSIS/Include",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/CMSIS/Device/ST/STM32F1xx/Include",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/STM32F1xx_HAL_Driver/Inc",
+            "-ID:/Code/aa/stm32f1project",
+            "-ID:/Code/aa/stm32f1project/User",
+            "-ID:/Code/aa/stm32f1project/Drives",
+            "-ID:/Code/aa/stm32f1project/Drives/CMSIS/Include",
+            "-ID:/Code/aa/stm32f1project/Drives/CMSIS/Device/ST/STM32F1xx/Include",
+            "-ID:/Code/aa/stm32f1project/Drives/STM32F1xx_HAL_Driver/Inc",
             "-c",
-            "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_ll_tim.c"
+            "D:/Code/aa/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_ll_tim.c"
         ]
     },
     {
-        "directory": "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project",
-        "file": "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_ll_usart.c",
+        "directory": "D:/Code/aa/stm32f1project",
+        "file": "D:/Code/aa/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_ll_usart.c",
         "arguments": [
             "D:/Downloads/App/arm-gnu-toolchain/bin/arm-none-eabi-gcc.exe",
             "-mcpu=cortex-m3",
@@ -1463,19 +1463,19 @@
             "-DUSE_HAL_DRIVER",
             "-DSTM32F103xB",
             "-D__STDC_LIMIT_MACROS",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/User",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/CMSIS/Include",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/CMSIS/Device/ST/STM32F1xx/Include",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/STM32F1xx_HAL_Driver/Inc",
+            "-ID:/Code/aa/stm32f1project",
+            "-ID:/Code/aa/stm32f1project/User",
+            "-ID:/Code/aa/stm32f1project/Drives",
+            "-ID:/Code/aa/stm32f1project/Drives/CMSIS/Include",
+            "-ID:/Code/aa/stm32f1project/Drives/CMSIS/Device/ST/STM32F1xx/Include",
+            "-ID:/Code/aa/stm32f1project/Drives/STM32F1xx_HAL_Driver/Inc",
             "-c",
-            "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_ll_usart.c"
+            "D:/Code/aa/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_ll_usart.c"
         ]
     },
     {
-        "directory": "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project",
-        "file": "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_ll_usb.c",
+        "directory": "D:/Code/aa/stm32f1project",
+        "file": "D:/Code/aa/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_ll_usb.c",
         "arguments": [
             "D:/Downloads/App/arm-gnu-toolchain/bin/arm-none-eabi-gcc.exe",
             "-mcpu=cortex-m3",
@@ -1485,19 +1485,19 @@
             "-DUSE_HAL_DRIVER",
             "-DSTM32F103xB",
             "-D__STDC_LIMIT_MACROS",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/User",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/CMSIS/Include",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/CMSIS/Device/ST/STM32F1xx/Include",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/STM32F1xx_HAL_Driver/Inc",
+            "-ID:/Code/aa/stm32f1project",
+            "-ID:/Code/aa/stm32f1project/User",
+            "-ID:/Code/aa/stm32f1project/Drives",
+            "-ID:/Code/aa/stm32f1project/Drives/CMSIS/Include",
+            "-ID:/Code/aa/stm32f1project/Drives/CMSIS/Device/ST/STM32F1xx/Include",
+            "-ID:/Code/aa/stm32f1project/Drives/STM32F1xx_HAL_Driver/Inc",
             "-c",
-            "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_ll_usb.c"
+            "D:/Code/aa/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_ll_usb.c"
         ]
     },
     {
-        "directory": "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project",
-        "file": "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_ll_utils.c",
+        "directory": "D:/Code/aa/stm32f1project",
+        "file": "D:/Code/aa/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_ll_utils.c",
         "arguments": [
             "D:/Downloads/App/arm-gnu-toolchain/bin/arm-none-eabi-gcc.exe",
             "-mcpu=cortex-m3",
@@ -1507,19 +1507,19 @@
             "-DUSE_HAL_DRIVER",
             "-DSTM32F103xB",
             "-D__STDC_LIMIT_MACROS",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/User",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/CMSIS/Include",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/CMSIS/Device/ST/STM32F1xx/Include",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/STM32F1xx_HAL_Driver/Inc",
+            "-ID:/Code/aa/stm32f1project",
+            "-ID:/Code/aa/stm32f1project/User",
+            "-ID:/Code/aa/stm32f1project/Drives",
+            "-ID:/Code/aa/stm32f1project/Drives/CMSIS/Include",
+            "-ID:/Code/aa/stm32f1project/Drives/CMSIS/Device/ST/STM32F1xx/Include",
+            "-ID:/Code/aa/stm32f1project/Drives/STM32F1xx_HAL_Driver/Inc",
             "-c",
-            "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_ll_utils.c"
+            "D:/Code/aa/stm32f1project/Drives/STM32F1xx_HAL_Driver/Src/stm32f1xx_ll_utils.c"
         ]
     },
     {
-        "directory": "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project",
-        "file": "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/SYSTEM/delay/delay.c",
+        "directory": "D:/Code/aa/stm32f1project",
+        "file": "D:/Code/aa/stm32f1project/Drives/SYSTEM/delay/delay.c",
         "arguments": [
             "D:/Downloads/App/arm-gnu-toolchain/bin/arm-none-eabi-gcc.exe",
             "-mcpu=cortex-m3",
@@ -1529,19 +1529,19 @@
             "-DUSE_HAL_DRIVER",
             "-DSTM32F103xB",
             "-D__STDC_LIMIT_MACROS",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/User",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/CMSIS/Include",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/CMSIS/Device/ST/STM32F1xx/Include",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/STM32F1xx_HAL_Driver/Inc",
+            "-ID:/Code/aa/stm32f1project",
+            "-ID:/Code/aa/stm32f1project/User",
+            "-ID:/Code/aa/stm32f1project/Drives",
+            "-ID:/Code/aa/stm32f1project/Drives/CMSIS/Include",
+            "-ID:/Code/aa/stm32f1project/Drives/CMSIS/Device/ST/STM32F1xx/Include",
+            "-ID:/Code/aa/stm32f1project/Drives/STM32F1xx_HAL_Driver/Inc",
             "-c",
-            "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/SYSTEM/delay/delay.c"
+            "D:/Code/aa/stm32f1project/Drives/SYSTEM/delay/delay.c"
         ]
     },
     {
-        "directory": "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project",
-        "file": "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/SYSTEM/sys/sys.c",
+        "directory": "D:/Code/aa/stm32f1project",
+        "file": "D:/Code/aa/stm32f1project/Drives/SYSTEM/sys/sys.c",
         "arguments": [
             "D:/Downloads/App/arm-gnu-toolchain/bin/arm-none-eabi-gcc.exe",
             "-mcpu=cortex-m3",
@@ -1551,19 +1551,19 @@
             "-DUSE_HAL_DRIVER",
             "-DSTM32F103xB",
             "-D__STDC_LIMIT_MACROS",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/User",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/CMSIS/Include",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/CMSIS/Device/ST/STM32F1xx/Include",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/STM32F1xx_HAL_Driver/Inc",
+            "-ID:/Code/aa/stm32f1project",
+            "-ID:/Code/aa/stm32f1project/User",
+            "-ID:/Code/aa/stm32f1project/Drives",
+            "-ID:/Code/aa/stm32f1project/Drives/CMSIS/Include",
+            "-ID:/Code/aa/stm32f1project/Drives/CMSIS/Device/ST/STM32F1xx/Include",
+            "-ID:/Code/aa/stm32f1project/Drives/STM32F1xx_HAL_Driver/Inc",
             "-c",
-            "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/SYSTEM/sys/sys.c"
+            "D:/Code/aa/stm32f1project/Drives/SYSTEM/sys/sys.c"
         ]
     },
     {
-        "directory": "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project",
-        "file": "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Projects/gcc/syscalls.c",
+        "directory": "D:/Code/aa/stm32f1project",
+        "file": "D:/Code/aa/stm32f1project/Projects/gcc/syscalls.c",
         "arguments": [
             "D:/Downloads/App/arm-gnu-toolchain/bin/arm-none-eabi-gcc.exe",
             "-mcpu=cortex-m3",
@@ -1573,19 +1573,19 @@
             "-DUSE_HAL_DRIVER",
             "-DSTM32F103xB",
             "-D__STDC_LIMIT_MACROS",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/User",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/CMSIS/Include",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/CMSIS/Device/ST/STM32F1xx/Include",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/STM32F1xx_HAL_Driver/Inc",
+            "-ID:/Code/aa/stm32f1project",
+            "-ID:/Code/aa/stm32f1project/User",
+            "-ID:/Code/aa/stm32f1project/Drives",
+            "-ID:/Code/aa/stm32f1project/Drives/CMSIS/Include",
+            "-ID:/Code/aa/stm32f1project/Drives/CMSIS/Device/ST/STM32F1xx/Include",
+            "-ID:/Code/aa/stm32f1project/Drives/STM32F1xx_HAL_Driver/Inc",
             "-c",
-            "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Projects/gcc/syscalls.c"
+            "D:/Code/aa/stm32f1project/Projects/gcc/syscalls.c"
         ]
     },
     {
-        "directory": "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project",
-        "file": "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/User/app.c",
+        "directory": "D:/Code/aa/stm32f1project",
+        "file": "D:/Code/aa/stm32f1project/User/app.c",
         "arguments": [
             "D:/Downloads/App/arm-gnu-toolchain/bin/arm-none-eabi-gcc.exe",
             "-mcpu=cortex-m3",
@@ -1595,19 +1595,19 @@
             "-DUSE_HAL_DRIVER",
             "-DSTM32F103xB",
             "-D__STDC_LIMIT_MACROS",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/User",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/CMSIS/Include",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/CMSIS/Device/ST/STM32F1xx/Include",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/STM32F1xx_HAL_Driver/Inc",
+            "-ID:/Code/aa/stm32f1project",
+            "-ID:/Code/aa/stm32f1project/User",
+            "-ID:/Code/aa/stm32f1project/Drives",
+            "-ID:/Code/aa/stm32f1project/Drives/CMSIS/Include",
+            "-ID:/Code/aa/stm32f1project/Drives/CMSIS/Device/ST/STM32F1xx/Include",
+            "-ID:/Code/aa/stm32f1project/Drives/STM32F1xx_HAL_Driver/Inc",
             "-c",
-            "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/User/app.c"
+            "D:/Code/aa/stm32f1project/User/app.c"
         ]
     },
     {
-        "directory": "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project",
-        "file": "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/User/init.c",
+        "directory": "D:/Code/aa/stm32f1project",
+        "file": "D:/Code/aa/stm32f1project/User/init.c",
         "arguments": [
             "D:/Downloads/App/arm-gnu-toolchain/bin/arm-none-eabi-gcc.exe",
             "-mcpu=cortex-m3",
@@ -1617,19 +1617,19 @@
             "-DUSE_HAL_DRIVER",
             "-DSTM32F103xB",
             "-D__STDC_LIMIT_MACROS",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/User",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/CMSIS/Include",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/CMSIS/Device/ST/STM32F1xx/Include",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/STM32F1xx_HAL_Driver/Inc",
+            "-ID:/Code/aa/stm32f1project",
+            "-ID:/Code/aa/stm32f1project/User",
+            "-ID:/Code/aa/stm32f1project/Drives",
+            "-ID:/Code/aa/stm32f1project/Drives/CMSIS/Include",
+            "-ID:/Code/aa/stm32f1project/Drives/CMSIS/Device/ST/STM32F1xx/Include",
+            "-ID:/Code/aa/stm32f1project/Drives/STM32F1xx_HAL_Driver/Inc",
             "-c",
-            "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/User/init.c"
+            "D:/Code/aa/stm32f1project/User/init.c"
         ]
     },
     {
-        "directory": "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project",
-        "file": "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/User/main.c",
+        "directory": "D:/Code/aa/stm32f1project",
+        "file": "D:/Code/aa/stm32f1project/User/main.c",
         "arguments": [
             "D:/Downloads/App/arm-gnu-toolchain/bin/arm-none-eabi-gcc.exe",
             "-mcpu=cortex-m3",
@@ -1639,19 +1639,19 @@
             "-DUSE_HAL_DRIVER",
             "-DSTM32F103xB",
             "-D__STDC_LIMIT_MACROS",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/User",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/CMSIS/Include",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/CMSIS/Device/ST/STM32F1xx/Include",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/STM32F1xx_HAL_Driver/Inc",
+            "-ID:/Code/aa/stm32f1project",
+            "-ID:/Code/aa/stm32f1project/User",
+            "-ID:/Code/aa/stm32f1project/Drives",
+            "-ID:/Code/aa/stm32f1project/Drives/CMSIS/Include",
+            "-ID:/Code/aa/stm32f1project/Drives/CMSIS/Device/ST/STM32F1xx/Include",
+            "-ID:/Code/aa/stm32f1project/Drives/STM32F1xx_HAL_Driver/Inc",
             "-c",
-            "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/User/main.c"
+            "D:/Code/aa/stm32f1project/User/main.c"
         ]
     },
     {
-        "directory": "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project",
-        "file": "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/User/stm32f1xx_it.c",
+        "directory": "D:/Code/aa/stm32f1project",
+        "file": "D:/Code/aa/stm32f1project/User/stm32f1xx_it.c",
         "arguments": [
             "D:/Downloads/App/arm-gnu-toolchain/bin/arm-none-eabi-gcc.exe",
             "-mcpu=cortex-m3",
@@ -1661,14 +1661,14 @@
             "-DUSE_HAL_DRIVER",
             "-DSTM32F103xB",
             "-D__STDC_LIMIT_MACROS",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/User",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/CMSIS/Include",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/CMSIS/Device/ST/STM32F1xx/Include",
-            "-ID:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/Drives/STM32F1xx_HAL_Driver/Inc",
+            "-ID:/Code/aa/stm32f1project",
+            "-ID:/Code/aa/stm32f1project/User",
+            "-ID:/Code/aa/stm32f1project/Drives",
+            "-ID:/Code/aa/stm32f1project/Drives/CMSIS/Include",
+            "-ID:/Code/aa/stm32f1project/Drives/CMSIS/Device/ST/STM32F1xx/Include",
+            "-ID:/Code/aa/stm32f1project/Drives/STM32F1xx_HAL_Driver/Inc",
             "-c",
-            "D:/Code/STM32/F1/103c8t6/\u667a\u80fd\u7f51\u7403\u5c0f\u8f66/stm32f1project/User/stm32f1xx_it.c"
+            "D:/Code/aa/stm32f1project/User/stm32f1xx_it.c"
         ]
     }
 ]
