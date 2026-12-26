@@ -25,8 +25,8 @@
 #define DISABLE                 0
 
 /* 设备使能管理，0为不使能，1为使能 */
-#define DEVICE_LED              DISABLE
-#define DEVICE_KEY              DISABLE
+#define DEVICE_LED              ENABLE
+#define DEVICE_KEY              ENABLE
 #define DEVICE_USART            DISABLE
 
 /* 软件/硬件 I2C 各自开关。OLED_MODE_SOFT、OLED_MODE_HARD 是总线类型，不能拿来当开关 */

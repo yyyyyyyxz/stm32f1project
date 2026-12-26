@@ -37,7 +37,7 @@
 #define OLED_I2C1_CLK_ENABLE()           __HAL_RCC_I2C1_CLK_ENABLE()
 #define OLED_I2C2_CLK_ENABLE()           __HAL_RCC_I2C2_CLK_ENABLE()
 #define OLED_AFIO_CLK_ENABLE()           __HAL_RCC_AFIO_CLK_ENABLE()
-#define OLED_I2C_SPEED                   10000U
+#define OLED_I2C_SPEED                   100000U
 #define OLED_I2C_TIMEOUT                 100U
 
 /* 屏幕与 SSD1306 命令。改分辨率或器件地址只改这里 */

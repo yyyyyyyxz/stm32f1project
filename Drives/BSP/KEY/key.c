@@ -68,56 +68,69 @@ void Key_Init(void)
     HAL_GPIO_Init(KEY4_GPIO_Port, &GPIO_InitStruct);
 }
 
+typedef struct
+{
+    GPIO_TypeDef *port;
+    uint16_t pin;
+    uint8_t code;
+} key_hw_t;
+
+static const key_hw_t s_key[4] = {
+    { KEY1_GPIO_Port, KEY1_Pin, KEY1_PRESSED }, /* 检测 KEY1 */
+    { KEY2_GPIO_Port, KEY2_Pin, KEY2_PRESSED }, /* 检测 KEY2 */
+    { KEY3_GPIO_Port, KEY3_Pin, KEY3_PRESSED }, /* 检测 KEY3 */
+    { KEY4_GPIO_Port, KEY4_Pin, KEY4_PRESSED }, /* 检测 KEY4 */
+};
+
 /**
  * 功能: 按键扫描函数
  * 参数: None
  * 返回: 0-无按键按下，1~4-对应按键按下
  * 说明: 检测到按下后，等待松手才返回，实现单次触发
+ *       扫描不阻塞：软件消抖 20ms，按下沿返回一次
  */
 uint8_t Key_Scan(void)
 {
-    /* 检测 KEY1 */
-    if (HAL_GPIO_ReadPin(KEY1_GPIO_Port, KEY1_Pin) == GPIO_PIN_SET) 
+    static uint8_t level[4];
+    static uint8_t stable[4];
+    static uint32_t tick[4];
+    static uint8_t ready;
+    uint32_t now = HAL_GetTick();
+    uint8_t event = KEY_NONE;
+    uint8_t i;
+
+    if (ready == 0U)
     {
-        HAL_Delay(5); /* 软件消抖 */
-        if (HAL_GPIO_ReadPin(KEY1_GPIO_Port, KEY1_Pin) == GPIO_PIN_SET) 
+        ready = 1U;
+        for (i = 0U; i < 4U; i++)
         {
-            while (HAL_GPIO_ReadPin(KEY1_GPIO_Port, KEY1_Pin) == GPIO_PIN_SET); /* 等待松手 */
-            return KEY1_PRESSED;
+            level[i] = (HAL_GPIO_ReadPin(s_key[i].port, s_key[i].pin) == GPIO_PIN_SET) ? 1U : 0U;
+            stable[i] = level[i];
+            tick[i] = now;
+        }
+        return KEY_NONE;
+    }
+
+    for (i = 0U; i < 4U; i++)
+    {
+        uint8_t down = (HAL_GPIO_ReadPin(s_key[i].port, s_key[i].pin) == GPIO_PIN_SET) ? 1U : 0U;
+
+        if (down != level[i])
+        {
+            level[i] = down;
+            tick[i] = now;
+        }
+        else if (((uint32_t)(now - tick[i]) >= 20U) && (stable[i] != down)) /* 软件消抖 */
+        {
+            stable[i] = down;
+            if ((down != 0U) && (event == KEY_NONE))
+            {
+                event = s_key[i].code;
+            }
         }
     }
-    /* 检测 KEY2 */
-    else if (HAL_GPIO_ReadPin(KEY2_GPIO_Port, KEY2_Pin) == GPIO_PIN_SET) 
-    {
-        HAL_Delay(5);
-        if (HAL_GPIO_ReadPin(KEY2_GPIO_Port, KEY2_Pin) == GPIO_PIN_SET) 
-        {
-            while (HAL_GPIO_ReadPin(KEY2_GPIO_Port, KEY2_Pin) == GPIO_PIN_SET);
-            return KEY2_PRESSED;
-        }
-    }
-    /* 检测 KEY3 */
-    else if (HAL_GPIO_ReadPin(KEY3_GPIO_Port, KEY3_Pin) == GPIO_PIN_SET) 
-    {
-        HAL_Delay(5);
-        if (HAL_GPIO_ReadPin(KEY3_GPIO_Port, KEY3_Pin) == GPIO_PIN_SET) 
-        {
-            while (HAL_GPIO_ReadPin(KEY3_GPIO_Port, KEY3_Pin) == GPIO_PIN_SET);
-            return KEY3_PRESSED;
-        }
-    }
-    /* 检测 KEY4 */
-    else if (HAL_GPIO_ReadPin(KEY4_GPIO_Port, KEY4_Pin) == GPIO_PIN_SET) 
-    {
-        HAL_Delay(5);
-        if (HAL_GPIO_ReadPin(KEY4_GPIO_Port, KEY4_Pin) == GPIO_PIN_SET) 
-        {
-            while (HAL_GPIO_ReadPin(KEY4_GPIO_Port, KEY4_Pin) == GPIO_PIN_SET);
-            return KEY4_PRESSED;
-        }
-    }
-    
-    return KEY_NONE; /* 无按键按下 */
+
+    return event; /* 无按键按下 */
 }
 
 /*----------------------------------------------------------------------------*/
